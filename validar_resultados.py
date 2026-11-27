@@ -8,7 +8,23 @@ from scipy import stats
 
 root = Path(__file__).resolve().parent
 out = root / 'datos_preparados'
-raw = pd.read_csv(root / 'datos' / 'online_shoppers_intention.csv')
+# Preflight: avoid a misleading pandas traceback if a prerequisite step was omitted.
+raw_path = root / 'datos' / 'online_shoppers_intention.csv'
+if not raw_path.is_file():
+    raise SystemExit('Falta el CSV original. Ejecutar primero: python obtener_datos.py')
+required = [
+    'online_shoppers_mcar.csv', 'descriptiva_numerica.csv',
+    'frecuencias_categoricas.csv', 'intervalos_docente.csv',
+    'resultados_inferencia.csv', 'registro_reproducibilidad.json',
+]
+missing = [name for name in required if not (out / name).is_file()]
+if missing:
+    raise SystemExit(
+        'Faltan resultados del notebook: ' + ', '.join(missing)
+        + '. Ejecutar primero: python validar_notebook.py; '
+          'después: python validar_resultados.py.'
+    )
+raw = pd.read_csv(raw_path)
 df = pd.read_csv(out / 'online_shoppers_mcar.csv')
 assert raw.shape == df.shape == (12330, 18)
 assert int(df.Revenue.sum()) == 1908
