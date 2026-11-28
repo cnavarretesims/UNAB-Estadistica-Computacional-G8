@@ -50,13 +50,13 @@ El respaldo de valores retirados se usa para comprobar integridad y para la impu
 
 - [PR #1](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/1): base V10, 19 commits en la solicitud; [CI 45933456843](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45933456843) exitosa para 907a551, con artefacto 15170265694. Aprobación registrada desde la cuenta de Cristian para el estado revisado.
 - [PR #3](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/3): auditoría complementaria, abierto desde la cuenta de Cristian, con dos commits cuyo autor y committer registrado es Codex; [CI 45938069274](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45938069274) exitosa para 5f4cbdd, artefacto 15171796112. Aprobado por cnavarretesims e integrado el 28/11; la ejecución cancelada durante instalación se reejecutó exitosamente (run 46049153778).
-- PR #4 (documentación) integrado mediante merge 0d185dec; comprobaciones exitosas antes del merge. La revisión personal de Cristian debe corresponder al estado definitivo del PR #1. Asistencia de IA declarada.
+- PR #4 (documentación) integrado mediante merge 0d185dec; comprobaciones exitosas antes del merge. Cristian aprobó la versión final del PR #1 el 28/11/2026 a las 20:18:51 UTC. Asistencia de IA declarada.
 
-Pendientes: revisión personal de la versión integrada, merge a main y CI final; confirmar modalidad y entrega en Canvas. Repositorio público desde el 28/11; la auditoría del historial no constituye certificación absoluta de ausencia de secretos. No se certifica nota ni participación humana a partir de operaciones automatizadas.
+**Cierre técnico (28/11/2026):** PR #1 integrado en `main` mediante commit `64bd4153fa5a8599d4268f4d9a96ad5603de1c78`, tras aprobación cruzada y dos comprobaciones exitosas. La [CI posterior al merge](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/46186016187) concluyó con éxito: descarga verificada, Formativa 1, ejecución de los tres notebooks, validación independiente de resultados y artefacto `15278814270`. Issue #2 cerrado. Pendientes académicos: confirmar autorización de la dupla, plazo efectivo de Sumativa 1, participación en foro de Formativa 1 y entregas en Canvas. Repositorio público desde el 28/11; la auditoría del historial no constituye certificación absoluta de ausencia de secretos. No se certifica nota ni participación humana a partir de operaciones automatizadas.
 
 ## Correspondencia con las rúbricas de Canvas
 
-Sumativa 1 (90 puntos): descriptiva, estimación, hipótesis, documentación, interpretación y presentación formal (15 puntos cada uno). El informe de referencia cubre estos criterios en las secciones 1–7; la ejecución automática no evalúa la calidad editorial ni garantiza calificación.
+Sumativa 1 (90 puntos): descriptiva, estimación, hipótesis, documentación, interpretación y presentación formal (15 puntos cada uno). El informe V12 de ocho páginas cubre estos criterios en las secciones 1–7; la ejecución automática no evalúa la calidad editorial ni garantiza calificación.
 
 Formativa 1 (99 puntos): los mismos seis criterios más publicación y dos comentarios fundamentados en el foro (9 puntos). Las instrucciones solicitan una ficha descriptiva de Fase 1, mientras la rúbrica incluye inferencia; se distinguen ambos entregables y se mantiene la misma fuente. La participación en el foro y entrega son personales, no acreditadas por CI. El script de Formativa 1 calcula resultados del CSV original sin MCAR y verifica sus cifras de referencia; no sustituye la ejecución de la Sumativa 1.
 
@@ -68,6 +68,20 @@ Los dos PDF están incorporados en la carpeta `Docs/`. Se verificó la coinciden
 - [Formativa 1 — Informe Grupo 8 (PDF)](Docs/Formativa1_Informe_Grupo8.pdf): `2830769d992f724613c10915e46a9c8378102720805cce7f7e52c2ec47835323` (150.019 bytes; objeto Git `ecd64c3266aed31905d896854827086d9cd584f2`).
 
 La copia ejecutada del notebook se entrega por separado y puede regenerarse mediante CI. La inspección histórica previa al merge abarcó 25 commits accesibles en cuatro ramas y 24 versiones únicas de archivos; no encontró patrones de credenciales buscados, con alcance limitado a esos patrones y referencias.
+
+## Control académico de cierre
+
+| Criterio Canvas | Sumativa 1 | Formativa 1 |
+|---|---|---|
+| Descriptiva (15) | pp. 3–5; 10 numéricas, 8 categóricas, 15 figuras en notebook | pp. 2–3; diccionario de 18 variables, perfiles y figuras |
+| Estimación (15) | p. 6; tres medias y proporción con IC95% | p. 4; mismos parámetros, CSV original |
+| Hipótesis (15) | p. 7; dos Welch y Pearson, Holm | p. 4; dos Welch y Pearson, Holm |
+| Documentación (15) | pp. 3, 8; CSV, MCAR, código, CI y huellas | pp. 1–4; fuente y script separado |
+| Interpretación (15) | pp. 4–8; asociación, magnitudes, acciones y límites | pp. 3–4; asociaciones y decisión preliminar |
+| Presentación (15) | plantilla oficial, 8 páginas, referencias | ficha independiente, 4 páginas |
+| Foro (9, solo Formativa) | No aplica | Pendiente de publicación y dos comentarios reales |
+
+La cobertura de los criterios no equivale a una nota otorgada. No se altera el código, los PDF ni la autoría de la versión académica aprobada. El alcance de la auditoría no incluye acreditar independencia real, representatividad del dataset ni participación personal en Canvas.
 
 ## Referencias
 
