@@ -38,19 +38,25 @@ Si el origen UCI no está disponible, colocar una copia exacta en `datos/online_
 | Preparación y calidad | CSV, máscara MCAR (semilla 42), respaldo y manifiesto; 1.480 faltantes artificiales en cada una de dos variables |
 | Análisis exploratorio | Descriptiva numérica, frecuencias, perfiles, Spearman y 15 figuras |
 | Estimación | Tres medias con IC95% normal (TCL), proporción Wald; Student y Wilson como comprobaciones complementarias |
-| Contrastes | Dos Welch y un chi-cuadrado de Pearson; supuestos, tamaños de efecto, ajuste Holm |
+| Contrastes | Dos Welch bilaterales y un chi-cuadrado de Pearson (asociación no direccional); supuestos, tamaños de efecto, ajuste Holm |
 | Interpretación | Lecturas estadísticas, implicancias comerciales, limitaciones y próximos pasos S2/S3 |
 | Notebook e informe | Registro de versiones, huellas SHA-256, validación numérica y CI; PDF final de máximo ocho páginas sin anexos y bibliografía APA 7 |
 
 El respaldo de valores retirados se usa para comprobar integridad y para la imputación futura, nunca para las estimaciones oficiales de esta fase. La auditoría adicional reproduce las 2.960 celdas retiradas y compara la base oficial con un escenario que excluye 125 filas adicionales idénticas: 12.330 frente a 12.205 filas; se conservan las 1.908 compras y las tres decisiones ajustadas por Holm. Conversión 15,4745% frente a 15,6329% (diferencia descriptiva de 0,1585 puntos porcentuales). No se prueba duplicación real ni equivalencia entre escenarios, y la base oficial no se modifica. Los contrastes son exploratorios; independencia y representatividad tienen limitaciones.
 
-## Evidencia y colaboración (27/11/2026)
+## Evidencia y colaboración (28/11/2026)
 
 - [PR #1](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/1): base V10, 19 commits en la solicitud; [CI 45933456843](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45933456843) exitosa para 907a551, con artefacto 15170265694. Aprobación registrada desde la cuenta de Cristian para el estado revisado.
-- [PR #3](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/3): auditoría complementaria, abierto desde la cuenta de Cristian, con dos commits cuyo autor y committer registrado es Codex; [CI 45938069274](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45938069274) exitosa para 5f4cbdd, artefacto 15171796112. Revisión técnica documentada; aprobación académica personal del propietario pendiente.
-- Esta rama candidata conserva ambos desarrollos y actualiza la documentación mediante asistencia de IA. No sustituye las aprobaciones humanas ni modifica la autoría existente. Su propia CI debe validarse antes de integración definitiva.
+- [PR #3](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/3): auditoría complementaria, abierto desde la cuenta de Cristian, con dos commits cuyo autor y committer registrado es Codex; [CI 45938069274](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45938069274) exitosa para 5f4cbdd, artefacto 15171796112. Aprobado por cnavarretesims e integrado el 28/11; la ejecución cancelada durante instalación se reejecutó exitosamente (run 46049153778).
+- Esta rama candidata conserva ambos desarrollos y actualiza la documentación mediante asistencia de IA. No sustituye las aprobaciones humanas ni modifica la autoría existente. CI candidata 46049206973 exitosa. La rama integrada del PR #1 (e920f74) tiene dos comprobaciones exitosas; falta revisión personal del estado actualizado.
 
-Pendientes: revisión personal, integración y CI final; recuperar la rúbrica íntegra de Canvas para contrastar los descriptores; actualizar el informe en la plantilla oficial; incorporar PDF final al repositorio y habilitar acceso al evaluador; confirmar modalidad y entrega en Canvas. No se certifica nota ni participación humana a partir de operaciones automatizadas.
+Pendientes: revisión personal de la versión integrada, merge a main y CI final; incorporar PDF final y confirmar modalidad y entrega en Canvas. Repositorio público desde el 28/11; la auditoría del historial no constituye certificación absoluta de ausencia de secretos. No se certifica nota ni participación humana a partir de operaciones automatizadas.
+
+## Correspondencia con las rúbricas de Canvas
+
+Sumativa 1 (90 puntos): descriptiva, estimación, hipótesis, documentación, interpretación y presentación formal (15 puntos cada uno). El informe de referencia cubre estos criterios en las secciones 1–7; la ejecución automática no evalúa la calidad editorial ni garantiza calificación.
+
+Formativa 1 (99 puntos): los mismos seis criterios más publicación y dos comentarios fundamentados en el foro (9 puntos). Las instrucciones solicitan una ficha descriptiva de Fase 1, mientras la rúbrica incluye inferencia; se distinguen ambos entregables y se mantiene la misma fuente. La participación en el foro y entrega son personales, no acreditadas por CI.
 
 ## Referencias
 
