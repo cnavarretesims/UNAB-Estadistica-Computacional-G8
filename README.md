@@ -52,7 +52,7 @@ El respaldo de valores retirados se usa para comprobar integridad y para la impu
 - [PR #3](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/3): auditoría complementaria, abierto desde la cuenta de Cristian, con dos commits cuyo autor y committer registrado es Codex; [CI 45938069274](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/45938069274) exitosa para 5f4cbdd, artefacto 15171796112. Aprobado por cnavarretesims e integrado el 28/11; la ejecución cancelada durante instalación se reejecutó exitosamente (run 46049153778).
 - PR #4 (documentación) integrado mediante merge 0d185dec; comprobaciones exitosas antes del merge. La revisión personal de Cristian debe corresponder al estado definitivo del PR #1. Asistencia de IA declarada.
 
-Pendientes: revisión personal de la versión integrada, merge a main y CI final; incorporar PDF final y confirmar modalidad y entrega en Canvas. Repositorio público desde el 28/11; la auditoría del historial no constituye certificación absoluta de ausencia de secretos. No se certifica nota ni participación humana a partir de operaciones automatizadas.
+Pendientes: revisión personal de la versión integrada, merge a main y CI final; confirmar modalidad y entrega en Canvas. Repositorio público desde el 28/11; la auditoría del historial no constituye certificación absoluta de ausencia de secretos. No se certifica nota ni participación humana a partir de operaciones automatizadas.
 
 ## Correspondencia con las rúbricas de Canvas
 
@@ -62,12 +62,12 @@ Formativa 1 (99 puntos): los mismos seis criterios más publicación y dos comen
 
 ## Archivos preparados para la entrega
 
-Se han preparado fuera del repositorio los dos PDF y la copia ejecutada del notebook. Las huellas SHA-256 de los PDF permiten comprobar la carga binaria posterior:
+Los dos PDF están incorporados en la carpeta `Docs/`. Se verificó la coincidencia byte a byte mediante las huellas de objetos Git calculadas sobre los archivos locales definitivos y comparadas con el árbol remoto del commit `f5298d8`. Las huellas SHA-256 de los archivos definitivos son:
 
-- `docs/Sumativa1_Informe_V12_Entrega.pdf`: `d5e1d604cd4a01f787cb798fc9e33eef6b57acce42f7699972c609ec0f6faab5`.
-- `docs/Formativa1_Informe_Grupo8.pdf`: `2830769d992f724613c10915e46a9c8378102720805cce7f7e52c2ec47835323`.
+- [Sumativa 1 — Informe V12 (PDF)](Docs/Sumativa1_Informe_V12_Entrega.pdf): `85d582389ca283ec570ff1cff0df92d2314bc798ccc0b62494e53ef0270910ce` (503.615 bytes; objeto Git `32fdb0ddc1f6f0be9e7f376ea54baf71a09aeee9`).
+- [Formativa 1 — Informe Grupo 8 (PDF)](Docs/Formativa1_Informe_Grupo8.pdf): `2830769d992f724613c10915e46a9c8378102720805cce7f7e52c2ec47835323` (150.019 bytes; objeto Git `ecd64c3266aed31905d896854827086d9cd584f2`).
 
-No se declara su incorporación hasta verificar los archivos en GitHub. La inspección histórica previa al merge abarcó 25 commits accesibles en cuatro ramas y 24 versiones únicas de archivos; no encontró patrones de credenciales buscados, con alcance limitado a esos patrones y referencias.
+La copia ejecutada del notebook se entrega por separado y puede regenerarse mediante CI. La inspección histórica previa al merge abarcó 25 commits accesibles en cuatro ramas y 24 versiones únicas de archivos; no encontró patrones de credenciales buscados, con alcance limitado a esos patrones y referencias.
 
 ## Referencias
 
