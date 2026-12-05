@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 20
     env:
       OPENBLAS_NUM_THREADS: '1'
-      MPLBACKEND: Agg
+      MPLBACKEND: module://matplotlib_inline.backend_inline
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
