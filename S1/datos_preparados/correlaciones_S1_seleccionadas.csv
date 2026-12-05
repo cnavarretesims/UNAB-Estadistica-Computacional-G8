@@ -1,0 +1,6 @@
+x,y,n,rho_S1,origen
+Informational,Informational_Duration,12330,0.9509578407923648,"Matriz Spearman del notebook S1, recalculada con casos disponibles por par"
+Administrative,Administrative_Duration,12330,0.9407254697608093,"Matriz Spearman del notebook S1, recalculada con casos disponibles por par"
+ProductRelated,ProductRelated_Duration,10850,0.881630530756003,"Matriz Spearman del notebook S1, recalculada con casos disponibles por par"
+BounceRates,ExitRates,10850,0.6029212814781917,"Matriz Spearman del notebook S1, recalculada con casos disponibles por par"
+PageValues,ExitRates,12330,-0.308002321188076,"Matriz Spearman del notebook S1, recalculada con casos disponibles por par"

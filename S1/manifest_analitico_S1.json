@@ -1,0 +1,26 @@
+{
+  "commit_referencia_ultimo_verificado": "3fd0185645860e690600182ad33fad99d9feecb2",
+  "raw_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "pdf_S1_sha256": "85d582389ca283ec570ff1cff0df92d2314bc798ccc0b62494e53ef0270910ce",
+  "pdf_S1_git_blob": "32fdb0ddc1f6f0be9e7f376ea54baf71a09aeee9",
+  "mascara_mcar": {
+    "semilla": 42,
+    "por_variable": 1480,
+    "interseccion": 173
+  },
+  "n": 12330,
+  "compras": 1908,
+  "alcance": "Subconjunto analítico de S1 congelada; archivos originales copiados sin modificar; se conserva el historial Git anterior.",
+  "archivos": {
+    "datos/online_shoppers_intention.csv": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+    "datos_preparados/online_shoppers_mcar.csv": "d659ca18510cad69b282eac9ad819c9cecd8232ca4580651bc5a418a3194eb49",
+    "datos_preparados/valores_originales_mcar.csv": "0b0dccbcbdd6f2f3c2b65ffa28b6181eec1ee8644b203266f30514032391b9e9",
+    "datos_preparados/mcar_manifest.json": "08f1cb2f22d6aae4b2fc98a581dd43a51984d324b47f7074cf0ddbe7b312b354",
+    "datos_preparados/intervalos_docente.csv": "99954fff8bcdf83a193a8fddfec4eb7d93274deb2ed650a1039f2cf4ea342573",
+    "datos_preparados/resultados_inferencia.csv": "224350e063d7ab87ceab371c78f71ddcdd193d02eb35c3f335498f4343f836e9",
+    "datos_preparados/perfil_VisitorType.csv": "0752b79c47ca20a22b0f90b2a13230a4ff23a105a1d47e958361967f6a439413",
+    "datos_preparados/correlaciones_S1_seleccionadas.csv": "39810ca1d6ffdf8caf2a1a15789fb76851bf4361299042b2eec89d3b22a58cd2",
+    "docs/Sumativa1_Informe_V12_Entrega.pdf": "85d582389ca283ec570ff1cff0df92d2314bc798ccc0b62494e53ef0270910ce",
+    "Sumativa1_Ecommerce.ipynb": "61b6f9f8fe14af8ccd2054c9d8c319d438e55fb1cab86d25180098b93fb875ae"
+  }
+}

@@ -1,0 +1,41 @@
+name: Validar Sumativa 2
+on:
+  push:
+    paths: ['S1/**', 'S2/**', '.github/workflows/validar-s2.yml']
+  pull_request:
+    paths: ['S1/**', 'S2/**', '.github/workflows/validar-s2.yml']
+concurrency:
+  group: validar-s2-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  estadistica-s2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Verificar integridad de entrega exacta
+        run: sha256sum -c S2/ENTREGA_SHA256.txt
+      - name: Instalar dependencias
+        run: python -m pip install -r S2/requirements.txt
+      - name: Registrar kernel reproducible
+        run: python -m ipykernel install --user --name python3
+      - name: Auditar salidas guardadas y reejecutar en copia temporal
+        run: python S2/reejecutar_S2.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-s2-v2
+          path: |
+            S2/Sumativa2_Informe_V2.pdf
+            S2/Sumativa2_Simulacion.ipynb
+            S2/ENTREGA_SHA256.txt
+            S2/resultados/
+            S2/figuras/
+          if-no-files-found: error
