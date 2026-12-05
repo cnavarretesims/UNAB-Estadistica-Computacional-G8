@@ -1,4 +1,43 @@
-# UNAB · MCDI501 Estadística Computacional — Grupo 8 · Formativa 1 y Sumativa 1
+# UNAB · MCDI501 Estadística Computacional — Grupo 8
+
+**Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
+
+## Sumativa 2 — cierre y entrega V2 (05/12/2026)
+
+La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 de simulación y remuestreo. El informe tiene siete páginas y el notebook conserva las siete celdas de código ejecutadas, sin errores registrados, y seis figuras. Consultar [S2/README.md](S2/README.md) para instrucciones de reproducción.
+
+### Entregables
+
+- [Informe Sumativa 2 V2 (PDF)](S2/Sumativa2_Informe_V2.pdf).
+- [Notebook ejecutado Sumativa 2 (.ipynb)](S2/Sumativa2_Simulacion.ipynb).
+- [Resultados validados para S3](S2/resultados/resultados_validados_S3.csv) y [protocolo S3](S2/resultados/protocolo_S3.json).
+- [Huellas SHA-256](S2/ENTREGA_SHA256.txt) y [auditoría de Cristian](revision_equipo/S2_revision_Cristian.md).
+
+La entrega grupal en Canvas requiere adjuntar PDF, notebook ejecutado y enlace al repositorio. El cierre técnico no acredita por sí mismo la entrega, la calificación ni la autorización de la dupla.
+
+### Trazabilidad de la rúbrica S2 (87 puntos)
+
+| Criterio | Máximo de rúbrica | Evidencia del informe y del repositorio |
+|---|---:|---|
+| Bootstrap | 18 | p. 2: cuatro parámetros de S1; 20.000 remuestras, IC percentil y BCa, comparación con IC clásicos |
+| Permutación | 15 | p. 3: tres contrastes, 20.000 permutaciones por prueba, diferencia de 784,78 s y ajuste Holm |
+| Correlaciones | 6 | p. 4: cinco pares Spearman, 10.000 remuestras pareadas por par; precisión y sensibilidad |
+| Monte Carlo | 24 | p. 5: 100.000 iteraciones por modelo, convergencia y datos sintéticos; supuestos explícitos |
+| Robustez | 15 | p. 6: jackknife, winsorización, Tukey, coincidencias y escenarios; distinguir decisión de magnitud |
+| Documentación | 9 | p. 7: 12 resultados validados, recomendaciones S3, prevención de fuga y trazabilidad |
+
+El alcance corresponde a una auditoría interna de cobertura; no asigna puntaje ni sustituye la evaluación docente. La simulación de compras es condicional a los supuestos; no demuestra causalidad ni garantiza una conversión futura.
+
+### Colaboración y preservación de la versión aprobada
+
+- [PR #6](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/6): versión V2 en `97ba193`, aprobada desde la cuenta de Cristian el 05/12/2026 a las 02:57:15 UTC. Integrada en `bc2b52d`. [CI S2 posterior al merge](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47473722842) exitosa, incluyendo verificación de huellas, auditoría numérica, reejecución en copia temporal y publicación del artefacto `evidencia-s2-v2` (15912703654). [CI S1](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47473722929) exitosa.
+- [PR #7](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/7): rama `cristian/s2-auditoria-personal`; [commit 885e46c](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/commit/885e46c61e7807d0c461338b1c0adbd1c6cf1b9c) con autor `cristianperezcortes`; comprobación de conversión por segmento y escenario hipotético, 27 líneas añadidas. Aprobado desde la cuenta de Claudio el 05/12/2026 a las 12:37:06 UTC; integrado por merge convencional `f30be8d`. [CI del PR #7](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47520754339) exitosa.
+- La comparación de `bc2b52d` con `f30be8d` muestra únicamente el nuevo archivo de auditoría; no cambia S1, S2 ni sus huellas. La CI de S2 se activa por cambios en S1/, S2/ o su workflow, por lo que un cambio exclusivamente documental fuera de esas rutas no exige reejecutar S2. [CI del merge #7](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47521116550).
+- La autoría de los commits y las revisiones se registran según GitHub; no se atribuye a los integrantes trabajo realizado por IA ni se presume una revisión humana adicional. Asistencia de IA declarada. Pendiente: entrega real en Canvas y comprobante.
+
+---
+
+## Antecedentes: Formativa 1 y Sumativa 1
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Fase 2: búsqueda y recopilación de información. Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés. La solicitud de continuidad como grupo de dos integrantes fue presentada al docente; su aceptación debe confirmarse.
 
