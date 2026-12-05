@@ -6,6 +6,13 @@
 
 La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 de simulación y remuestreo. El informe tiene siete páginas y el notebook conserva las siete celdas de código ejecutadas, sin errores registrados, y seis figuras. Consultar [S2/README.md](S2/README.md) para instrucciones de reproducción.
 
+### Navegación y versión de referencia
+
+- [Versión académica V2 revisada en PR #6](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/tree/97ba193353b2cfd712bd8bdd1901f81072fe6d94/S2).
+- [Instrucciones de reproducción de S2](S2/README.md).
+- [Antecedentes de Formativa 1 y Sumativa 1](#antecedentes-formativa-1-y-sumativa-1).
+- [Validación posterior al cierre documental PR #8](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47521373565): todos los pasos del flujo de notebooks finalizaron correctamente. La validación S2 de referencia sigue siendo la ejecución 47473722842, dado que los cambios posteriores no modificaron los archivos académicos de S2.
+
 ### Entregables
 
 - [Informe Sumativa 2 V2 (PDF)](S2/Sumativa2_Informe_V2.pdf).
@@ -14,6 +21,8 @@ La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 d
 - [Huellas SHA-256](S2/ENTREGA_SHA256.txt) y [auditoría de Cristian](revision_equipo/S2_revision_Cristian.md).
 
 La entrega grupal en Canvas requiere adjuntar PDF, notebook ejecutado y enlace al repositorio. El cierre técnico no acredita por sí mismo la entrega, la calificación ni la autorización de la dupla.
+
+**Control administrativo:** la revisión técnica no acredita autorización para utilizar IA en la evaluación ni sustituye las exigencias de elaboración personal. El equipo debe comprobar la normativa aplicable y resolver cualquier restricción con el docente antes de presentar los archivos; la entrega en Canvas no está verificada. La asistencia de IA se conserva declarada en los documentos y en el historial. Esta actualización administrativa también fue asistida por IA y no constituye un nuevo aporte personal de los integrantes.
 
 ### Trazabilidad de la rúbrica S2 (87 puntos)
 
