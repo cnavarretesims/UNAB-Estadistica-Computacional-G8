@@ -1,0 +1,20 @@
+{
+  "version": "V2",
+  "PageValues": {
+    "modelo_principal": "excluir",
+    "EDA": "conservar retrospectivamente",
+    "reintroduccion": "solo variable histórica disponible antes del corte y sin etiqueta ni transacción objetivo"
+  },
+  "corte": "variables disponibles al instante de predicción; si no se acredita, clasificación retrospectiva",
+  "split": "antes de preprocesar; grupos de filas idénticas; estratificar; sin identificadores de usuario",
+  "MCAR": "preservar máscara y respaldo; ajustar imputación exclusivamente en entrenamiento y folds; respaldo solo para evaluar error",
+  "metricas": [
+    "PR-AUC",
+    "ROC-AUC",
+    "recall",
+    "precision",
+    "calibración",
+    "matriz de confusión"
+  ],
+  "estado": "protocolo S3; no se entrena modelo en S2"
+}

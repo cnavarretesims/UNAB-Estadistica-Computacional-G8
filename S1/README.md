@@ -1,0 +1,2 @@
+# Sumativa 1 · Línea base congelada
+Copias de referencia para reproducir S2, preservando el estado original aprobado (commit 3fd0185645860e690600182ad33fad99d9feecb2). No se modifica el informe V12 ni el código original en la raíz del repositorio. `manifest_analitico_S1.json` verifica los archivos analíticos. La copia ejecutada del notebook se conserva con sus salidas. Fuente: Sakar & Kastro (2018), UCI, DOI https://doi.org/10.24432/C5F88Q (CC BY 4.0).

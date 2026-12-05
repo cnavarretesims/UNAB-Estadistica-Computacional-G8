@@ -1,0 +1,11 @@
+BCa SciPy ProductRelated_Duration: OK
+BCa SciPy BounceRates: OK
+BCa SciPy ProductRelated: OK
+BCa SciPy Revenue: OK
+Sumativa2_Simulacion.ipynb: todas las celdas de código ejecutadas sin errores
+f3_s2_Tutorial_01_Primera_Simulacion_Ejecutado.ipynb: todas las celdas de código ejecutadas sin errores
+f3_s2_Tutorial_02_MonteCarlo_Proyecto_Ejecutado.ipynb: todas las celdas de código ejecutadas sin errores
+f3_s2_Tutorial_03_Fundamentos_Bootstrap_Ejecutado.ipynb: todas las celdas de código ejecutadas sin errores
+f3_s2_Tutorial_04_Analisis_Sensibilidad_Ejecutado.ipynb: todas las celdas de código ejecutadas sin errores
+Integridad S1, IC percentil y BCa, permutación, Spearman, MC, robustez, notebooks y huellas S2: OK.
+V2: asimetría/curtosis, Welch+IC+d, permutación en segundos, integridad MCAR, protocolo S3, 7 celdas con salidas y seis gráficos: OK.

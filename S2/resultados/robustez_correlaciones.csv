@@ -1,0 +1,21 @@
+escenario,x,y,n,rho,delta_rho
+Oficial,Informational,Informational_Duration,12330,0.9509578407923648,0.0
+Oficial,Administrative,Administrative_Duration,12330,0.9407254697608093,1.1102230246251565e-16
+Oficial,ProductRelated,ProductRelated_Duration,10850,0.881630530756003,0.0
+Oficial,BounceRates,ExitRates,10850,0.6029212814781917,0.0
+Oficial,PageValues,ExitRates,12330,-0.308002321188076,0.0
+Sin coincidencias adicionales,Informational,Informational_Duration,12205,0.9508108900511455,-0.0001469507412192872
+Sin coincidencias adicionales,Administrative,Administrative_Duration,12205,0.9393460954180489,-0.0013793743427602534
+Sin coincidencias adicionales,ProductRelated,ProductRelated_Duration,10738,0.8780296407487833,-0.003600890007219637
+Sin coincidencias adicionales,BounceRates,ExitRates,10737,0.5897050550384848,-0.01321622643970688
+Sin coincidencias adicionales,PageValues,ExitRates,12205,-0.3038111351500884,0.0041911860379876265
+Winsor 1–99%,Informational,Informational_Duration,12330,0.9509482184578,-9.622334564807211e-06
+Winsor 1–99%,Administrative,Administrative_Duration,12330,0.9407286103739952,3.1406131860700626e-06
+Winsor 1–99%,ProductRelated,ProductRelated_Duration,10850,0.8816225006503943,-8.030105608680671e-06
+Winsor 1–99%,BounceRates,ExitRates,10850,0.6029199773214606,-1.3041567310523305e-06
+Winsor 1–99%,PageValues,ExitRates,12330,-0.30796924108309137,3.308010498465075e-05
+Tukey 1.5 RIC,Informational,Informational_Duration,12330,0.9509578407923648,0.0
+Tukey 1.5 RIC,Administrative,Administrative_Duration,11036,0.9446925554193875,0.003967085658578284
+Tukey 1.5 RIC,ProductRelated,ProductRelated_Duration,9723,0.8458300454565993,-0.035800485299403606
+Tukey 1.5 RIC,BounceRates,ExitRates,9464,0.4079699702170926,-0.1949513112610991
+Tukey 1.5 RIC,PageValues,ExitRates,11231,-0.2648959954458384,0.043106325742237606
