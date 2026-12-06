@@ -1,9 +1,11 @@
-"""Controles complementarios de integridad y consistencia; no modifica archivos.
-Herramienta de revisión técnica asistida por IA. Requiere dependencias de S2.
+"""Comprobaciones de integridad, continuidad y coherencia para S2 V4.
+Control técnico asistido por IA; no certifica autoría ni revisión humana.
 """
 from pathlib import Path
 import hashlib
 import json
+from zipfile import ZipFile
+from xml.etree import ElementTree as ET
 
 import nbformat
 import numpy as np
@@ -21,18 +23,18 @@ def digest(path):
 
 
 def verify_hashes():
-    """Verifica los bytes de todos los archivos declarados en la entrega."""
     files = {}
     for line in (S2 / 'ENTREGA_SHA256.txt').read_text(encoding='utf-8').splitlines():
         if not line.strip():
             continue
         sha, name = line.split('  ', 1)
-        path = ROOT / name
-        if name in files or not path.is_relative_to(S2):
-            raise ValueError(f'Ruta inválida o duplicada: {name}')
+        path = (ROOT / name).resolve()
+        assert name not in files and path.is_relative_to(S2.resolve()), name
         assert path.is_file() and digest(path) == sha, f'Huella distinta: {name}'
         files[name] = sha
     required = {'S2/Sumativa2_Informe_V2.pdf', 'S2/Sumativa2_Informe_V3.pdf',
+                'S2/Sumativa2_Informe_V4_Plantilla_UNAB.pdf',
+                'S2/Sumativa2_Informe_V4_Plantilla_UNAB.docx',
                 'S2/Sumativa2_Simulacion.ipynb', 'S2/validar_S2.py',
                 'S2/reejecutar_S2.py', 'S2/verificar_entrega.py'}
     assert required <= files.keys(), 'Faltan entregables en las huellas'
@@ -42,7 +44,6 @@ def verify_hashes():
 
 
 def verify_mcar(raw, prepared):
-    """Reconstruye los índices y valores ocultos usando la configuración S1."""
     meta = json.loads((D / 'mcar_manifest.json').read_text(encoding='utf-8'))
     assert digest(S1 / 'datos/online_shoppers_intention.csv') == meta['sha256']
     expected = raw.copy()
@@ -69,7 +70,6 @@ def holm(values):
 
 
 def verify_statistics(raw):
-    """Recalcula Holm y momentos teóricos de Monte Carlo desde datos base."""
     perm = pd.read_csv(OUT / 'permutacion.csv')
     np.testing.assert_allclose(holm(perm.p_permutacion), perm.p_Holm_perm, rtol=1e-12)
     for _, block in pd.read_csv(OUT / 'robustez_hipotesis.csv').groupby('escenario'):
@@ -109,6 +109,28 @@ def verify_notebook():
     print('Notebook: siete celdas ejecutadas, seis figuras y cero salidas de error.')
 
 
+def verify_template():
+    ns = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
+    with ZipFile(S2 / 'Sumativa2_Informe_V4_Plantilla_UNAB.docx') as archive:
+        doc = ET.fromstring(archive.read('word/document.xml'))
+        assert any(n.startswith('word/media/') for n in archive.namelist())
+    paras = [''.join(x.itertext()) for x in doc.findall('.//w:t', ns)]
+    text = '\n'.join(paras)
+    for label in ('Evaluación Sumativa 2', 'Validación, Simulación y Métodos de Remuestreo',
+                  'Información de la evaluación', 'Índice',
+                  'Validación de resultados de S1 mediante bootstrap',
+                  'Validación de pruebas de hipótesis mediante permutación',
+                  'Evaluación de estabilidad de correlaciones',
+                  'Simulación Monte Carlo basada en parámetros de S1', 'Análisis de robustez',
+                  'Preparación para la Sumativa 3', 'Bibliografía (APA 7)'):
+        assert label in text, f'Falta sección: {label}'
+    assert '[Desarrollen aquí]' not in text and '«título del proyecto»' not in text
+    assert 'asistidas por IA' in text
+    # La paginación y correspondencia visual con el PDF se validan localmente al renderizar.
+    assert (S2 / 'Sumativa2_Informe_V4_Plantilla_UNAB.pdf').read_bytes().startswith(b'%PDF-')
+    print('Plantilla: portada, ficha, índice, seis apartados y bibliografía completos.')
+
+
 if __name__ == '__main__':
     verify_hashes()
     raw = pd.read_csv(S1 / 'datos/online_shoppers_intention.csv')
@@ -116,4 +138,5 @@ if __name__ == '__main__':
     verify_mcar(raw, prepared)
     verify_statistics(raw)
     verify_notebook()
+    verify_template()
     print('Controles complementarios satisfactorios; no acreditan revisión personal ni envío.')
