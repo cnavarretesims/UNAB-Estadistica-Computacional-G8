@@ -2,9 +2,9 @@
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
 
-## Sumativa 2 — cierre y entrega V2 (05/12/2026)
+## Sumativa 2 — V4 en plantilla oficial (06/12/2026)
 
-La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 de simulación y remuestreo. El informe tiene siete páginas y el notebook conserva las siete celdas de código ejecutadas, sin errores registrados, y seis figuras. Consultar [S2/README.md](S2/README.md) para instrucciones de reproducción.
+La V4 utiliza la plantilla oficial UNAB: portada, información de evaluación, índice, seis apartados y bibliografía dentro de siete páginas. Conserva la línea base de S1 y las siete celdas ejecutadas de V2/V3 con seis gráficos, sin modificar resultados, semillas ni código. Consultar [S2/README.md](S2/README.md) para instrucciones de reproducción.
 
 ### Navegación y versión de referencia
 
@@ -13,9 +13,12 @@ La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 d
 - [Antecedentes de Formativa 1 y Sumativa 1](#antecedentes-formativa-1-y-sumativa-1).
 - [Validación posterior al cierre documental PR #8](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47521373565): todos los pasos del flujo de notebooks finalizaron correctamente. La validación S2 de referencia sigue siendo la ejecución 47473722842, dado que los cambios posteriores no modificaron los archivos académicos de S2.
 
-### Propuesta de revisión V3 — pendiente de aprobación
+### Entregables V4 — revisión personal pendiente
 
-La propuesta V3 mejora la explicación didáctica y la presentación, incorpora comprobaciones complementarias y conserva íntegros los resultados, semillas, código y salidas de S2. No sustituye la versión aprobada V2 hasta completar la revisión personal de ambos integrantes. [PDF V3 propuesto](S2/Sumativa2_Informe_V3.pdf) · [Notebook V3 propuesto](S2/Sumativa2_Simulacion.ipynb) · [Control de cambios](revision_equipo/CONTROL_V3.md).
+- [Informe PDF V4 en plantilla oficial](S2/Sumativa2_Informe_V4_Plantilla_UNAB.pdf) · [Word editable](S2/Sumativa2_Informe_V4_Plantilla_UNAB.docx).
+- [Notebook V4 ejecutado](S2/Sumativa2_Simulacion.ipynb) · [Huellas SHA-256 V4](S2/ENTREGA_SHA256.txt).
+- [Auditoría técnica y de rúbrica V4](revision_equipo/CONTROL_V4.md) · [Reproducción](S2/README.md).
+- V3 se integró mediante PR #10; [PDF](S2/Sumativa2_Informe_V3.pdf), [notebook V3 congelado](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/677961d6adb05addae66739c598678f5db6628b4/S2/Sumativa2_Simulacion.ipynb) y [control histórico](revision_equipo/CONTROL_V3.md).
 
 ### Entregables V2 de referencia
 
@@ -32,8 +35,8 @@ La entrega grupal en Canvas requiere adjuntar PDF, notebook ejecutado y enlace a
 
 | Criterio | Máximo de rúbrica | Evidencia del informe y del repositorio |
 |---|---:|---|
-| Bootstrap | 18 | p. 2: cuatro parámetros de S1; 20.000 remuestras, IC percentil y BCa, comparación con IC clásicos |
-| Permutación | 15 | p. 3: tres contrastes, 20.000 permutaciones por prueba, diferencia de 784,78 s y ajuste Holm |
+| Bootstrap | 18 | p. 3: cuatro parámetros de S1; 20.000 remuestras, IC percentil y BCa, comparación con IC clásicos |
+| Permutación | 15 | p. 4: tres contrastes, 20.000 permutaciones por prueba, diferencia de 784,78 s y ajuste Holm |
 | Correlaciones | 6 | p. 4: cinco pares Spearman, 10.000 remuestras pareadas por par; precisión y sensibilidad |
 | Monte Carlo | 24 | p. 5: 100.000 iteraciones por modelo, convergencia y datos sintéticos; supuestos explícitos |
 | Robustez | 15 | p. 6: jackknife, winsorización, Tukey, coincidencias y escenarios; distinguir decisión de magnitud |
@@ -41,7 +44,13 @@ La entrega grupal en Canvas requiere adjuntar PDF, notebook ejecutado y enlace a
 
 El alcance corresponde a una auditoría interna de cobertura; no asigna puntaje ni sustituye la evaluación docente. La simulación de compras es condicional a los supuestos; no demuestra causalidad ni garantiza una conversión futura.
 
-### Colaboración y preservación de la versión aprobada
+### Colaboración y preservación de las versiones aprobadas
+
+- [PR #9](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/9): control administrativo aprobado por Cristian el 06/12/2026 a las 13:02:50 UTC e integrado en `12864b4`.
+- [PR #10](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/10): propuesta V3 (`677961d`) aprobada por Cristian el 06/12/2026 a las 13:03:37 UTC e integrada en `e9eb82a`. [CI notebook](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47544446663) y [CI S2](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47544446676) exitosas.
+- [PR #11](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/11): [commit de Cristian c21098d](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/commit/c21098dcb6ad03b9cdb45e29d8fd1fb803d6e86c), 73 líneas de revisión documental asistida por IA, aprobado por Claudio el 06/12/2026 a las 13:44:25 UTC e integrado en `6744620`. [CI](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47603998231) exitosa. [Registro de Cristian](revision_equipo/S2_control_entrega_V3_Cristian.md).
+- Las advertencias pendientes en las revisiones corresponden a Node.js 20 y módulos obsoletos de las acciones de GitHub, no a fallos del análisis. Se conservan las versiones de acciones y dependencias ya validadas para este cierre; su actualización queda como mantenimiento posterior.
+- La V4 es una adaptación editorial y documental asistida por IA. Las aprobaciones previas no se presentan como aprobación de los nuevos archivos V4; corresponde revisión de ambos integrantes y entrega efectiva en Canvas.
 
 - [PR #6](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/6): versión V2 en `97ba193`, aprobada desde la cuenta de Cristian el 05/12/2026 a las 02:57:15 UTC. Integrada en `bc2b52d`. [CI S2 posterior al merge](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47473722842) exitosa, incluyendo verificación de huellas, auditoría numérica, reejecución en copia temporal y publicación del artefacto `evidencia-s2-v2` (15912703654). [CI S1](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47473722929) exitosa.
 - [PR #7](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/pull/7): rama `cristian/s2-auditoria-personal`; [commit 885e46c](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/commit/885e46c61e7807d0c461338b1c0adbd1c6cf1b9c) con autor `cristianperezcortes`; comprobación de conversión por segmento y escenario hipotético, 27 líneas añadidas. Aprobado desde la cuenta de Claudio el 05/12/2026 a las 12:37:06 UTC; integrado por merge convencional `f30be8d`. [CI del PR #7](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47520754339) exitosa.
