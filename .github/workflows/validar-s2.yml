@@ -25,7 +25,7 @@ jobs:
         run: sha256sum -c S2/ENTREGA_SHA256.txt
       - name: Instalar dependencias
         run: python -m pip install -r S2/requirements.txt
-      - name: Verificar MCAR, Holm, Monte Carlo e integridad complementaria
+      - name: Verificar MCAR, Holm, Monte Carlo, plantilla e integridad
         run: python S2/verificar_entrega.py
       - name: Registrar kernel reproducible
         run: python -m ipykernel install --user --name python3
@@ -33,10 +33,13 @@ jobs:
         run: python S2/reejecutar_S2.py
       - uses: actions/upload-artifact@v4
         with:
-          name: evidencia-s2-v3-propuesta
+          name: evidencia-s2-v4
           path: |
             S2/Sumativa2_Informe_V2.pdf
             S2/Sumativa2_Informe_V3.pdf
+            S2/Sumativa2_Informe_V4_Plantilla_UNAB.pdf
+            S2/Sumativa2_Informe_V4_Plantilla_UNAB.docx
+            S2/README.md
             S2/verificar_entrega.py
             S2/Sumativa2_Simulacion.ipynb
             S2/ENTREGA_SHA256.txt
