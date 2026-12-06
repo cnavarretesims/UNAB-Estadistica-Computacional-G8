@@ -13,12 +13,16 @@ La versión académica V2 conserva la línea base de S1 y desarrolla la fase 3 d
 - [Antecedentes de Formativa 1 y Sumativa 1](#antecedentes-formativa-1-y-sumativa-1).
 - [Validación posterior al cierre documental PR #8](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/actions/runs/47521373565): todos los pasos del flujo de notebooks finalizaron correctamente. La validación S2 de referencia sigue siendo la ejecución 47473722842, dado que los cambios posteriores no modificaron los archivos académicos de S2.
 
-### Entregables
+### Propuesta de revisión V3 — pendiente de aprobación
+
+La propuesta V3 mejora la explicación didáctica y la presentación, incorpora comprobaciones complementarias y conserva íntegros los resultados, semillas, código y salidas de S2. No sustituye la versión aprobada V2 hasta completar la revisión personal de ambos integrantes. [PDF V3 propuesto](S2/Sumativa2_Informe_V3.pdf) · [Notebook V3 propuesto](S2/Sumativa2_Simulacion.ipynb) · [Control de cambios](revision_equipo/CONTROL_V3.md).
+
+### Entregables V2 de referencia
 
 - [Informe Sumativa 2 V2 (PDF)](S2/Sumativa2_Informe_V2.pdf).
-- [Notebook ejecutado Sumativa 2 (.ipynb)](S2/Sumativa2_Simulacion.ipynb).
+- [Notebook ejecutado Sumativa 2 V2 (.ipynb)](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/97ba193353b2cfd712bd8bdd1901f81072fe6d94/S2/Sumativa2_Simulacion.ipynb).
 - [Resultados validados para S3](S2/resultados/resultados_validados_S3.csv) y [protocolo S3](S2/resultados/protocolo_S3.json).
-- [Huellas SHA-256](S2/ENTREGA_SHA256.txt) y [auditoría de Cristian](revision_equipo/S2_revision_Cristian.md).
+- [Huellas SHA-256 de V2](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/97ba193353b2cfd712bd8bdd1901f81072fe6d94/S2/ENTREGA_SHA256.txt) y [auditoría de Cristian](revision_equipo/S2_revision_Cristian.md).
 
 La entrega grupal en Canvas requiere adjuntar PDF, notebook ejecutado y enlace al repositorio. El cierre técnico no acredita por sí mismo la entrega, la calificación ni la autorización de la dupla.
 
