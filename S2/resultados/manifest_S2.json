@@ -16,18 +16,24 @@
     "S2/figuras/03_correlaciones.png": "2a86c407e29d0c6a8a318d1eacb216e8f3e1e494c1528e47cf5b4fe0774c0c2c",
     "S2/figuras/04_monte_carlo.png": "d5ab381f653773e273633c5c3338f8af9763d38aa63d742ccdcfa5e4c2636030",
     "S2/figuras/05_robustez.png": "7c8be5e3792657b7112468237b23b021d00769087971f742128764ed8721f31c",
+    "S2/figuras/06_decision_V5.png": "245db6c0c828a380792f1341899ff0982dd4a2dd584db2a4305dff66266374ca",
+    "S2/figuras/07_convergencia_V5.png": "3b8d43f8577b3bb818ec1b0a71d9664b282fb0f34afcc0bcf74e94fdae0f3d8b",
     "S2/resultados/bootstrap_parametros.csv": "54b05a55c69154cb178c39b6d407ff5b6c03fcebca910506a21756ed2024c7a6",
     "S2/resultados/cobertura_sensibilidad.csv": "a0a9adf8ac4f57a499c50a083b3922805d19a730a1af6a9ff75a0df88cb8a9d3",
     "S2/resultados/convergencia.csv": "9cd131a895d67e38eb1125fdd7188c0215c865b2fc7e604f87730f47761e7121",
+    "S2/resultados/convergencia_V5.csv": "1c83a48f67a3a281e3fcecd0374c0b4bf58886382317bd5a811ddfda8adbc652",
     "S2/resultados/correlaciones_bootstrap.csv": "030ec8465f8dbf431e4bbb40af6d98845958ae52e034843056d5db112779db04",
     "S2/resultados/datos_sinteticos_segmento.csv": "103278feca66a4d14ee8280292f19896b1aac6fbd5143ee65887fa3c5678b634",
     "S2/resultados/distribuciones_MC.npz": "c47c221bbb04a24239c2accfcf91488c7d510c05e4393a7d25fa7328e8fbe484",
+    "S2/resultados/distribuciones_MC_V5.npz": "3b7a2c2535e4879619ac2cb42857c8fbb0c1d083e1c088a242f59726af00f86f",
     "S2/resultados/distribuciones_bootstrap.npz": "97d90c242f6e2ea73f897810fe157939672d529aeeb8893801585b5393ab1e17",
     "S2/resultados/distribuciones_correlaciones.npz": "7a88480cc49cf248c827c69571836b060a805116e89af418a736bf4c40596118",
     "S2/resultados/distribuciones_permutacion.npz": "10b2e54313687216662a65843363571b413a3b7dcc995cf927d8a5772b3201f0",
     "S2/resultados/fidelidad_sinteticos.csv": "bfd38d343986471287d57db5cbadd253c76016fe7696e32c88dbc4e730fa512e",
     "S2/resultados/forma_distribuciones.csv": "b4a602b63bee46312dc91216de014da7d8e431c3e556baa8dcaa333846a35661",
+    "S2/resultados/metas_comerciales_V5.csv": "0ec32084cfb6a1cd46b2d4a2f58898a54e00752915f6502fc55b678bc255be3b",
     "S2/resultados/monte_carlo.csv": "6be044218a3af85ed345bb59774868bf1d6a51cefd5a7f1c45377823d1bdabff",
+    "S2/resultados/monte_carlo_incertidumbre_V5.csv": "963156344a81d10cf6a6d3de046452dca124023da90d918568312c34047830a6",
     "S2/resultados/observaciones_influyentes.csv": "5d3b4b3469fa6b6932a163cce5535cbaec4f042ac9172a54e4a137d6bdb3c1e4",
     "S2/resultados/permutacion.csv": "4167d99e8ed1fa94b126e79142b031d048998d8092f3bc7f4a409814dfb8214f",
     "S2/resultados/protocolo_S3.json": "93e63e0e94a669ec8212f01bb3499e1e353c4476293c760954ca2a97e96d7c11",
@@ -35,6 +41,7 @@
     "S2/resultados/robustez_correlaciones.csv": "98817e1393f51acfd6beef298ed54a463703626768ca811a70a28243233f7bbb",
     "S2/resultados/robustez_hipotesis.csv": "f01b152f590917a47c5c3009cf641a3367a640fcd86c0deac9bb63fafbcaeaf7",
     "S2/resultados/robustez_parametros.csv": "1115c32d164984a68d84abff41dc46e2b5adfa72a7c39ccd068f24903ab74594",
-    "S2/resultados/sensibilidad_MC.csv": "0b65a5754893d2ef30c9e738aec898725f0f8fea6d3555e99cf648e5b1eecb84"
+    "S2/resultados/sensibilidad_MC.csv": "0b65a5754893d2ef30c9e738aec898725f0f8fea6d3555e99cf648e5b1eecb84",
+    "S2/resultados/umbrales_robustez_V5.csv": "397c040967db9b600a634c03802ce26a2926354ec6fd28de9484662ec94b153d"
   }
 }

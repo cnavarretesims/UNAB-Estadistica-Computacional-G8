@@ -1,0 +1,28 @@
+tipo,id,peor_cambio,umbral,unidad,estable
+parametro,ProductRelated_Duration,34.27008785118842,5.0,porcentaje relativo,False
+parametro,ProductRelated_Duration,34.27008785118842,10.0,porcentaje relativo,False
+parametro,ProductRelated_Duration,34.27008785118842,20.0,porcentaje relativo,False
+parametro,BounceRates,70.82820632652128,5.0,porcentaje relativo,False
+parametro,BounceRates,70.82820632652128,10.0,porcentaje relativo,False
+parametro,BounceRates,70.82820632652128,20.0,porcentaje relativo,False
+parametro,ProductRelated,31.719230982835718,5.0,porcentaje relativo,False
+parametro,ProductRelated,31.719230982835718,10.0,porcentaje relativo,False
+parametro,ProductRelated,31.719230982835718,20.0,porcentaje relativo,False
+parametro,Revenue,1.0241704219582568,5.0,porcentaje relativo,True
+parametro,Revenue,1.0241704219582568,10.0,porcentaje relativo,True
+parametro,Revenue,1.0241704219582568,20.0,porcentaje relativo,True
+correlacion,Informational / Informational_Duration,0.0001469507412192872,0.05,rho absoluto,True
+correlacion,Informational / Informational_Duration,0.0001469507412192872,0.1,rho absoluto,True
+correlacion,Informational / Informational_Duration,0.0001469507412192872,0.2,rho absoluto,True
+correlacion,Administrative / Administrative_Duration,0.003967085658578284,0.05,rho absoluto,True
+correlacion,Administrative / Administrative_Duration,0.003967085658578284,0.1,rho absoluto,True
+correlacion,Administrative / Administrative_Duration,0.003967085658578284,0.2,rho absoluto,True
+correlacion,ProductRelated / ProductRelated_Duration,0.035800485299403606,0.05,rho absoluto,True
+correlacion,ProductRelated / ProductRelated_Duration,0.035800485299403606,0.1,rho absoluto,True
+correlacion,ProductRelated / ProductRelated_Duration,0.035800485299403606,0.2,rho absoluto,True
+correlacion,BounceRates / ExitRates,0.1949513112610991,0.05,rho absoluto,False
+correlacion,BounceRates / ExitRates,0.1949513112610991,0.1,rho absoluto,False
+correlacion,BounceRates / ExitRates,0.1949513112610991,0.2,rho absoluto,True
+correlacion,PageValues / ExitRates,0.043106325742237606,0.05,rho absoluto,True
+correlacion,PageValues / ExitRates,0.043106325742237606,0.1,rho absoluto,True
+correlacion,PageValues / ExitRates,0.043106325742237606,0.2,rho absoluto,True
