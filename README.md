@@ -2,7 +2,14 @@
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
 
-## Sumativa 2 — V4 en plantilla oficial (06/12/2026)
+## Sumativa 2 — V5 (revisión 07/12/2026)
+
+- [Informe V5 PDF, siete páginas](S2/Sumativa2_Informe_V5_Plantilla_UNAB.pdf) · [Word editable](S2/Sumativa2_Informe_V5_Plantilla_UNAB.docx) · [Notebook ejecutado](S2/Sumativa2_Simulacion.ipynb).
+- [Control de calidad V5](revision_equipo/CONTROL_V5.md) · [Huellas y controles](S2/ENTREGA_SHA256.txt) · [Reproducción](S2/README.md).
+- Incertidumbre de tasas por bootstrap estratificado, metas hipotéticas, sensibilidad de criterios de robustez, nuevos gráficos y recomendaciones S3; se conserva S1 y la evidencia numérica de V4. Ocho celdas de código y ocho gráficos; reejecución local independiente y comparación de CSV satisfactorias.
+- Revisión técnica y editorial asistida por IA. V5 requiere revisión personal; no se presume aprobación de los integrantes ni envío a Canvas. Las fechas y aprobaciones de las versiones previas se conservan como antecedentes históricos.
+
+## Antecedente histórico: Sumativa 2 — V4 en plantilla oficial (06/12/2026)
 
 La V4 utiliza la plantilla oficial UNAB: portada, información de evaluación, índice, seis apartados y bibliografía dentro de siete páginas. Conserva la línea base de S1 y las siete celdas ejecutadas de V2/V3 con seis gráficos, sin modificar resultados, semillas ni código. Consultar [S2/README.md](S2/README.md) para instrucciones de reproducción.
 
@@ -16,7 +23,7 @@ La V4 utiliza la plantilla oficial UNAB: portada, información de evaluación, �
 ### Entregables V4 — revisión personal pendiente
 
 - [Informe PDF V4 en plantilla oficial](S2/Sumativa2_Informe_V4_Plantilla_UNAB.pdf) · [Word editable](S2/Sumativa2_Informe_V4_Plantilla_UNAB.docx).
-- [Notebook V4 ejecutado](S2/Sumativa2_Simulacion.ipynb) · [Huellas SHA-256 V4](S2/ENTREGA_SHA256.txt).
+- [Notebook V4 ejecutado](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/2c6acca79f018f8b7d57b67a9bc9aa6caed4497c/S2/Sumativa2_Simulacion.ipynb) · [Huellas SHA-256 V4](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/2c6acca79f018f8b7d57b67a9bc9aa6caed4497c/S2/ENTREGA_SHA256.txt).
 - [Auditoría técnica y de rúbrica V4](revision_equipo/CONTROL_V4.md) · [Reproducción](S2/README.md).
 - V3 se integró mediante PR #10; [PDF](S2/Sumativa2_Informe_V3.pdf), [notebook V3 congelado](https://github.com/cnavarretesims/UNAB-Estadistica-Computacional-G8/blob/677961d6adb05addae66739c598678f5db6628b4/S2/Sumativa2_Simulacion.ipynb) y [control histórico](revision_equipo/CONTROL_V3.md).
 
