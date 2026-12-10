@@ -23,7 +23,7 @@ def validar(local_copy=False):
     for r in matrix['criterios']:
         assert r['id'] not in ids and r['aceptacion'] and r['fuente'] and r['evidencia_prevista']
         ids.add(r['id']); totals[r['evaluacion']] += r['puntos']
-        assert r['estado'] == 'pendiente_desarrollo'
+        assert r['estado'] in {'pendiente_desarrollo','validado_local','parcial_validado_local'}
     assert totals == {'F2': 96, 'S3': 105} and len(ids) == 10
     assert cfg['split']['train'] == .7 and cfg['split']['test'] == .3
     assert set(cfg['excluir_predictores']) == {'Revenue','PageValues'}
@@ -55,10 +55,7 @@ def validar(local_copy=False):
         for cell in nb.cells:
             if cell.cell_type == 'code':
                 compile(cell.source, str(path), 'exec')
-        executed = NotebookClient(nb,timeout=120,kernel_name='python3',resources={'metadata':{'path':str(ROOT)}}).execute()
-        assert all(o.output_type != 'error' for c in executed.cells if c.cell_type == 'code' for o in c.outputs)
-        print('Esqueleto ejecutado en memoria:',path.name)
-    print('Matriz 96/105, protocolo, fuentes y esqueletos: OK. No se entrenaron modelos.')
+    print('Matriz 96/105, protocolo, fuentes y estructura: OK. Reejecución en validar_etapas4_6.py.')
     if local_copy: print('Alcance local parcial: no verifica manifiesto completo S2 ni git diff.')
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-name: Validar preparación S3 y Formativa 2
+name: Validar Formativa 2 y avance S3
 on:
   push:
     paths: ['S3/**', 'Formativa2/**', 'S1/**', 'S2/**', '.github/workflows/validar-preparacion-s3.yml']
@@ -7,9 +7,13 @@ on:
 permissions:
   contents: read
 jobs:
-  preparacion:
+  preparacion-modelamiento:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,9 +21,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.5'
-      - name: Instalar dependencias de preparación
+      - name: Instalar dependencias fijadas
         run: python -m pip install -r S3/requirements_preparacion.txt
       - name: Registrar kernel
         run: python -m ipykernel install --user --name python3
-      - name: Verificar línea base, matriz y ejecutar esqueletos
+      - name: Verificar línea base S1/S2 y matriz
         run: python S3/src/validar_preparacion.py
+      - name: Validar partición, Logit, imputación OLS y reejecutar notebooks en copia temporal
+        run: python S3/src/validar_etapas4_6.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-formativa2-s3-etapas4-6
+          path: |
+            Formativa2/Formativa2_Modelamiento.ipynb
+            Formativa2/resultados/
+            S3/Sumativa3_Modelamiento_Maestro.ipynb
+            S3/resultados/
+            revision_equipo/CONTROL_ETAPAS4_6.md
+          if-no-files-found: error

@@ -1,3 +1,2 @@
-# Formativa2/resultados
-Métricas y gráficos de la práctica; sin resultados hasta entrenamiento.
-Estado: pendiente de desarrollo.
+# Evidencia Formativa 2
+Coeficientes, odds ratios e IC clásicos y agrupados por firma, VIF, métricas y umbral OOF. Gráficos incorporados en notebook ejecutado. Resultados reproducibles; no calificación oficial.

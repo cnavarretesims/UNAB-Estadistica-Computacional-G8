@@ -1,5 +1,5 @@
 {
-  "alcance": "Plan, no certifica cumplimiento académico",
+  "alcance": "Evidencia de etapas 4–6; validación técnica no califica ni acredita revisión personal",
   "F2_total": 96,
   "S3_total": 105,
   "criterios": [
@@ -11,7 +11,8 @@
       "fuente": "Semana_3_editable, pp. 7–9",
       "evidencia_prevista": "Notebook F2: parte 1; manifiesto de partición",
       "aceptacion": "Referencias S1/S2; faltantes y extremos; eliminación o imputación simple justificada; 70/30; escalado ajustado solo en train.",
-      "estado": "pendiente_desarrollo"
+      "estado": "validado_local",
+      "evidencia_real": "Formativa2/Formativa2_Modelamiento.ipynb y Formativa2/resultados/f2_*"
     },
     {
       "evaluacion": "F2",
@@ -21,7 +22,8 @@
       "fuente": "Semana_3_editable, pp. 8–9",
       "evidencia_prevista": "Notebook F2: parte 2; tabla coeficientes",
       "aceptacion": "3–5 variables justificadas; coeficientes, OR, significancia, VIF y diagnóstico básico.",
-      "estado": "pendiente_desarrollo"
+      "estado": "validado_local",
+      "evidencia_real": "Formativa2/Formativa2_Modelamiento.ipynb y Formativa2/resultados/f2_*"
     },
     {
       "evaluacion": "F2",
@@ -31,7 +33,8 @@
       "fuente": "Semana_3_editable, pp. 8–9",
       "evidencia_prevista": "Notebook F2: parte 3; métricas y gráficos",
       "aceptacion": "Matriz de confusión test, accuracy, precision, recall, F1, curva ROC y AUC; interpretación contextual.",
-      "estado": "pendiente_desarrollo"
+      "estado": "validado_local",
+      "evidencia_real": "Formativa2/Formativa2_Modelamiento.ipynb y Formativa2/resultados/f2_*"
     },
     {
       "evaluacion": "F2",
@@ -41,7 +44,8 @@
       "fuente": "Semana_3_editable, pp. 8–9",
       "evidencia_prevista": "Notebook F2: parte 4",
       "aceptacion": "Síntesis Markdown de máximo una página; conexión S1/S2, evaluación crítica, mejoras S3.",
-      "estado": "pendiente_desarrollo"
+      "estado": "validado_local",
+      "evidencia_real": "Formativa2/Formativa2_Modelamiento.ipynb y Formativa2/resultados/f2_*"
     },
     {
       "evaluacion": "S3",
@@ -51,7 +55,8 @@
       "fuente": "Plantilla S3, p. 3",
       "evidencia_prevista": "Notebook maestro, sección 1; tablas de imputación",
       "aceptacion": "Referencia MCAR S1; por cada variable faltante 3–5 predictores, regresión múltiple, ajuste en train, supuestos, desempeño y número imputado; comparar tres estrategias y preservación de distribuciones/correlaciones.",
-      "estado": "pendiente_desarrollo"
+      "estado": "parcial_validado_local",
+      "evidencia_real": "OLS y diagnóstico de ambas variables ejecutados; comparación integral de tres estrategias pendiente (actividad 7)"
     },
     {
       "evaluacion": "S3",
