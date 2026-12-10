@@ -1,0 +1,107 @@
+{
+  "alcance": "Plan, no certifica cumplimiento académico",
+  "F2_total": 96,
+  "S3_total": 105,
+  "criterios": [
+    {
+      "evaluacion": "F2",
+      "id": "F2.1",
+      "puntos": 21,
+      "criterio": "Preparación de datos",
+      "fuente": "Semana_3_editable, pp. 7–9",
+      "evidencia_prevista": "Notebook F2: parte 1; manifiesto de partición",
+      "aceptacion": "Referencias S1/S2; faltantes y extremos; eliminación o imputación simple justificada; 70/30; escalado ajustado solo en train.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "F2",
+      "id": "F2.2",
+      "puntos": 30,
+      "criterio": "Modelo de regresión logística",
+      "fuente": "Semana_3_editable, pp. 8–9",
+      "evidencia_prevista": "Notebook F2: parte 2; tabla coeficientes",
+      "aceptacion": "3–5 variables justificadas; coeficientes, OR, significancia, VIF y diagnóstico básico.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "F2",
+      "id": "F2.3",
+      "puntos": 30,
+      "criterio": "Evaluación de desempeño predictivo",
+      "fuente": "Semana_3_editable, pp. 8–9",
+      "evidencia_prevista": "Notebook F2: parte 3; métricas y gráficos",
+      "aceptacion": "Matriz de confusión test, accuracy, precision, recall, F1, curva ROC y AUC; interpretación contextual.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "F2",
+      "id": "F2.4",
+      "puntos": 15,
+      "criterio": "Síntesis y reflexión",
+      "fuente": "Semana_3_editable, pp. 8–9",
+      "evidencia_prevista": "Notebook F2: parte 4",
+      "aceptacion": "Síntesis Markdown de máximo una página; conexión S1/S2, evaluación crítica, mejoras S3.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.1",
+      "puntos": 21,
+      "criterio": "Manejo inteligente de datos faltantes",
+      "fuente": "Plantilla S3, p. 3",
+      "evidencia_prevista": "Notebook maestro, sección 1; tablas de imputación",
+      "aceptacion": "Referencia MCAR S1; por cada variable faltante 3–5 predictores, regresión múltiple, ajuste en train, supuestos, desempeño y número imputado; comparar tres estrategias y preservación de distribuciones/correlaciones.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.2",
+      "puntos": 30,
+      "criterio": "Clasificación mediante regresión logística",
+      "fuente": "Plantilla S3, p. 3",
+      "evidencia_prevista": "Notebook maestro, sección 2; coeficientes y métricas",
+      "aceptacion": "70/30; outliers justificados; escalado y categorías; tres modelos (S1/S2, stepwise, AIC/BIC); OR, coeficientes, VIF, linealidad logit, influencia y residuos; matrices train/test, accuracy, precision, recall, F1, ROC/AUC; selección justificada.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.3",
+      "puntos": 30,
+      "criterio": "Estabilidad mediante bootstrap",
+      "fuente": "Plantilla S3, p. 3",
+      "evidencia_prevista": "Notebook maestro, sección 3; tabla IC y diagnóstico",
+      "aceptacion": "Mejor modelo; bootstrap de entrenamiento; IC95% coeficientes y OR; comparación con IC tradicionales e identificación de inestabilidad; registrar fallos de ajuste.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.4",
+      "puntos": 9,
+      "criterio": "Impacto de la imputación",
+      "fuente": "Plantilla S3, p. 4",
+      "evidencia_prevista": "Notebook maestro, sección 4; tabla comparativa",
+      "aceptacion": "Reajustar modelo final con eliminación, imputación simple y regresión; tamaño, coeficientes, IC, AUC y accuracy test; comparar también test común y cobertura.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.5",
+      "puntos": 9,
+      "criterio": "Informe final integrado",
+      "fuente": "Plantilla S3, pp. 2 y 4",
+      "evidencia_prevista": "S3/informe/",
+      "aceptacion": "PDF máximo 10 páginas; plantilla; resumen ejecutivo, introducción, metodología, resultados, discusión, conclusiones, APA 7 y trazabilidad S1→S2→S3.",
+      "estado": "pendiente_desarrollo"
+    },
+    {
+      "evaluacion": "S3",
+      "id": "S3.6",
+      "puntos": 6,
+      "criterio": "Presentación del proyecto",
+      "fuente": "Plantilla S3, p. 4",
+      "evidencia_prevista": "S3/presentacion/",
+      "aceptacion": "10 minutos, video o en vivo; problema, metodología integrada, resultados y recomendaciones.",
+      "estado": "pendiente_desarrollo"
+    }
+  ]
+}

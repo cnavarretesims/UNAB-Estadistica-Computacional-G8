@@ -1,0 +1,73 @@
+{
+  "version": "0.1-plan",
+  "estado": "preparacion_sin_entrenamiento",
+  "baseline_commit": "09d8707ec4462869b66fda06a165de5d23162ad3",
+  "dataset": "S1/datos_preparados/online_shoppers_mcar.csv",
+  "objetivo": "Revenue",
+  "n": 12330,
+  "compras": 1908,
+  "variables_mcar": [
+    "ProductRelated_Duration",
+    "BounceRates"
+  ],
+  "faltantes_por_variable": 1480,
+  "interseccion": 173,
+  "casos_completos": 9543,
+  "excluir_predictores": [
+    "Revenue",
+    "PageValues"
+  ],
+  "split": {
+    "train": 0.7,
+    "test": 0.3,
+    "semilla": 42,
+    "estratificar": true,
+    "grupos": "Construir grupos por firma de predictores observados sin Revenue, PageValues ni columnas enmascaradas; impedir coincidencias entre particiones y folds.",
+    "criterio": "Aproximar 70/30 y prevalencia; informar conteos reales sin sacrificar grupos. Elegir partición sin usar desempeño.",
+    "evaluacion": "Partición común F2/S3; congelar protocolo y selección por CV de train; métricas del test F2 no se usan para elegir modelo S3. Declarar exposición previa por S1/S2 y F2; no es una validación externa ni test prospectivo prístino."
+  },
+  "preprocesamiento": "Ajustar imputador, límites de extremos, escalador, codificador y selección solo con train/fold; nunca usar Revenue, PageValues ni respaldo MCAR como predictor. Ajustar límites físicos (duración >=0; tasa 0..1) y documentar recortes.",
+  "imputacion": {
+    "estrategias": [
+      "eliminacion",
+      "simple",
+      "regresion_lineal_multiple"
+    ],
+    "predictores_por_variable": [
+      3,
+      5
+    ],
+    "restriccion": "Usar predictores disponibles y completos; elegir asociaciones S1/S2 y confirmar en train; respaldo exclusivamente para evaluación de error, no ajuste ni selección con test; MAE/RMSE/R2 y diagnóstico de supuestos."
+  },
+  "clasificacion": {
+    "modelos": [
+      "S1_S2",
+      "stepwise",
+      "AIC_BIC"
+    ],
+    "seleccion": "Criterios explícitos y validación cruzada por grupos en train; comparar AIC/BIC solo entre ajustes con mismas filas y definición de verosimilitud; reportar discrepancias. Definir umbral sin test; evaluación final en test.",
+    "metricas_obligatorias": [
+      "accuracy",
+      "precision",
+      "recall",
+      "F1",
+      "ROC-AUC",
+      "matriz_confusion"
+    ],
+    "complementarias": [
+      "PR-AUC",
+      "calibracion",
+      "cobertura"
+    ],
+    "bootstrap": "Remuestrear solo entrenamiento respetando grupos; mantener especificación final y reestimar pipeline según alcance declarado; IC95% de coeficientes/OR, comparación clásica y fallos. Número de remuestras a justificar con estabilidad, S2 como referencia."
+  },
+  "corte": "Sin datos por instante, clasificación retrospectiva de sesiones. No afirmar intervención en tiempo real ni causalidad.",
+  "f2": "3–5 predictores; opción simple preliminar; confirmar elección dentro de entrenamiento.",
+  "comparacion_imputacion": "Mismos IDs de partición; comparar test común completo y cobertura, además de test disponible por estrategia; ninguna estrategia puede ganar por eliminar casos difíciles.",
+  "pendientes": [
+    "Ejecutar partición y fijar índices",
+    "Ajustar y validar modelos",
+    "Confirmar rúbrica S3 por niveles y fecha",
+    "Revisión personal de estudiantes"
+  ]
+}

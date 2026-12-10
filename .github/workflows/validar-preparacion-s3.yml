@@ -1,0 +1,25 @@
+name: Validar preparación S3 y Formativa 2
+on:
+  push:
+    paths: ['S3/**', 'Formativa2/**', 'S1/**', 'S2/**', '.github/workflows/validar-preparacion-s3.yml']
+  pull_request:
+    paths: ['S3/**', 'Formativa2/**', 'S1/**', 'S2/**', '.github/workflows/validar-preparacion-s3.yml']
+permissions:
+  contents: read
+jobs:
+  preparacion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Instalar dependencias de preparación
+        run: python -m pip install -r S3/requirements_preparacion.txt
+      - name: Registrar kernel
+        run: python -m ipykernel install --user --name python3
+      - name: Verificar línea base, matriz y ejecutar esqueletos
+        run: python S3/src/validar_preparacion.py
