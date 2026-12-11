@@ -1,0 +1,56 @@
+{
+  "source_manifests": [
+    {
+      "manifest": "manifest.json",
+      "verified": 18,
+      "unavailable": [
+        "S3/src/modelos_etapas7_9.py",
+        "S3/src/validar_etapas7_9.py",
+        ".github/workflows/validar-etapas7-9.yml"
+      ]
+    },
+    {
+      "manifest": "manifest.json",
+      "verified": 22,
+      "unavailable": [
+        "S3/src/modelos_etapas10_12.py",
+        "S3/src/validar_etapas10_12.py",
+        ".github/workflows/validar-etapas10-12.yml"
+      ]
+    },
+    {
+      "manifest": "manifest_etapas4_6.json",
+      "verified": 18,
+      "unavailable": [
+        ".github/workflows/validar-preparacion-s3.yml",
+        "Formativa2/README.md",
+        "S3/README.md",
+        "S3/plan/MATRIZ_CUMPLIMIENTO.md",
+        "S3/plan/matriz_cumplimiento.json",
+        "S3/plan/protocolo_modelamiento.json",
+        "S3/requirements_preparacion.txt",
+        "S3/src/datos_modelamiento.py",
+        "S3/src/formativa_modelo.py",
+        "S3/src/imputacion_lineal.py",
+        "S3/src/validar_etapas4_6.py",
+        "S3/src/validar_preparacion.py"
+      ]
+    }
+  ],
+  "notebook_code_cells": 15,
+  "figures": 9,
+  "dataset_sha256": "d659ca18510cad69b282eac9ad819c9cecd8232ca4580651bc5a418a3194eb49",
+  "n": 12330,
+  "train": 8631,
+  "test": 3699,
+  "metric_rows_checked": 16,
+  "bootstrap_shape": [
+    10000,
+    15
+  ],
+  "ols_independent": true,
+  "roc_auc_and_confusion_metrics": true,
+  "bootstrap_alerts": 7,
+  "coefficient_and_information_criteria_checks": true,
+  "source_code_not_local": "Reejecución integral nueva mediante CI; archivos de datos y resultados locales auditados."
+}

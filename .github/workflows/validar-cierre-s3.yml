@@ -1,0 +1,43 @@
+name: Validar cierre integrado S3
+on:
+  push:
+    paths: ['S3/**', 'Formativa2/**', 'revision_equipo/**', '.github/workflows/validar-cierre-s3.yml']
+  pull_request:
+    paths: ['S3/**', 'Formativa2/**', 'revision_equipo/**', '.github/workflows/validar-cierre-s3.yml']
+permissions:
+  contents: read
+jobs:
+  cierre:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Dependencias reproducibles y kernel
+        run: |
+          python -m pip install -r S3/requirements_preparacion.txt pypdf==5.9.0
+          python -m ipykernel install --user --name python3
+      - name: Preservar línea base
+        run: python S3/src/validar_preparacion.py
+      - name: Verificar entregables y reejecutar notebook integrado
+        run: python S3/src/validar_cierre_s3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-cierre-s3
+          path: |
+            S3/ENTREGA_FINAL_SHA256.txt
+            S3/README_CIERRE.md
+            S3/Sumativa3_Modelamiento_Integrado.ipynb
+            S3/informe/Sumativa3_Informe_Final_Plantilla_UNAB.*
+            S3/presentacion/Sumativa3_*
+            revision_equipo/CONTROL_CIERRE_S3.md
+            revision_equipo/AUDITORIA_NUMERICA_S3.json
+          if-no-files-found: error
