@@ -1,0 +1,4 @@
+estrategia,n_train,cobertura_train,compras_train,conversion_train,imputadas_train
+eliminacion,6705,0.7768508863399375,1029,0.1534675615212528,0
+mediana,8631,1.0,1336,0.15479087011933726,2049
+regresion,8631,1.0,1336,0.15479087011933726,2049

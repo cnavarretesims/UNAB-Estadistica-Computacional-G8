@@ -1,0 +1,117 @@
+{
+  "imputacion": {
+    "estrategia": "regresion",
+    "criterio": "Cobertura completa prioritaria; AP OOF train; tolerancia 0.005 en AP a favor de OLS por menor RMSE oculto OOF en etapa 6. Eliminación como referencia sobre casos comunes.",
+    "diferencia_AP_OLS_menos_mediana": 0.0098855167996022,
+    "no_test": true,
+    "advertencia": "AP sobre OOF de procedimientos en train es descriptiva; elección del mejor puede ser optimista."
+  },
+  "modelos": {
+    "modelo_3": "BIC",
+    "criterio": "BIC si AP OOF train no es inferior al AIC en más de 0.005; ambos resultados conservados.",
+    "candidatos_principales": [
+      "S1_S2",
+      "stepwise",
+      "BIC"
+    ],
+    "preprocesamiento": {
+      "winsor": {
+        "ProductRelated_Duration": [
+          0.0,
+          9040.758759700024
+        ],
+        "ProductRelated": [
+          1.0,
+          230.0
+        ],
+        "Administrative": [
+          0.0,
+          14.0
+        ],
+        "Administrative_Duration": [
+          0.0,
+          864.5958332900082
+        ],
+        "Informational": [
+          0.0,
+          6.0
+        ],
+        "Informational_Duration": [
+          0.0,
+          688.6833333100028
+        ]
+      },
+      "media_transformada": {
+        "ProductRelated_Duration": 6.020502684461897,
+        "BounceRates": 0.022130363531548996,
+        "ProductRelated": 2.8843886317887457,
+        "ExitRates": 0.042881118766423365,
+        "Administrative": 0.7907695725285223,
+        "Administrative_Duration": 2.2983737138642386,
+        "Informational": 0.23518682780254,
+        "Informational_Duration": 0.8417312410094605,
+        "SpecialDay": 0.059367396593673974
+      },
+      "escala": {
+        "ProductRelated_Duration": 1.9545297812713518,
+        "BounceRates": 0.047334708807435615,
+        "ProductRelated": 1.11528286942519,
+        "ExitRates": 0.04810118855032848,
+        "Administrative": 0.8580918925606439,
+        "Administrative_Duration": 2.3583296628848185,
+        "Informational": 0.48922455229109824,
+        "Informational_Duration": 1.808068817572164,
+        "SpecialDay": 0.19562476109611096
+      },
+      "categorias": {
+        "VisitorType": {
+          "reference": "Returning_Visitor",
+          "levels": [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ]
+        },
+        "Month": {
+          "reference": "May",
+          "levels": [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ]
+        },
+        "Weekend": {
+          "reference": "False",
+          "levels": [
+            "False",
+            "True"
+          ]
+        }
+      }
+    },
+    "pool": [
+      "ProductRelated_Duration",
+      "BounceRates",
+      "VisitorType",
+      "ProductRelated",
+      "ExitRates",
+      "Administrative",
+      "Administrative_Duration",
+      "Informational",
+      "Informational_Duration",
+      "SpecialDay",
+      "Month",
+      "Weekend"
+    ],
+    "modelo_final": "pendiente_etapa10",
+    "test": "no consultado en etapas 7–9"
+  },
+  "alcance": "Entrenamiento y folds agrupados exclusivamente; resultados de test, bootstrap y modelo final reservados a actividades posteriores."
+}
