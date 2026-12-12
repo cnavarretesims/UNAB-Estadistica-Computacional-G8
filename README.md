@@ -4,6 +4,8 @@
 
 ## Sumativa 3 — cierre integrado en PR14
 
+- [Refuerzo de criterios de rúbrica y comparaciones pareadas](revision_equipo/REFUERZO_RUBRICA_S3.md). Evidencia adicional con modelos congelados; CI nueva por confirmar.
+
 - [Índice de entregables](S3/README_CIERRE.md) · [Matriz de criterios](S3/plan/MATRIZ_CUMPLIMIENTO.md) · [Auditoría complementaria](revision_equipo/AUDITORIA_CONTINUIDAD_S3.md).
 - El cierre integrado inicial pasó CI; dos validadores presentaron discrepancias numéricas mínimas en AUC/AP. Corrección de tolerancias aplicada en esta rama; nueva CI pendiente. Exposición y aprobación cruzada pendientes.
 
