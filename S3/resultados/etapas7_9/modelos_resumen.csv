@@ -1,0 +1,5 @@
+metodo,variables,n_variables,n,k,logLik,AIC,BIC
+S1_S2,ProductRelated_Duration;BounceRates;VisitorType,3,8631,5,-3358.598399662004,6727.196799324008,6762.512377585106
+stepwise,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8,8631,18,-3232.436975043542,6500.873950087084,6628.010031827038
+AIC,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8,8631,18,-3232.436975043542,6500.873950087084,6628.010031827038
+BIC,ProductRelated_Duration;VisitorType;ExitRates;Administrative_Duration;Month,5,8631,15,-3240.948653299306,6511.897306598612,6617.844041381907

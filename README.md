@@ -2,6 +2,13 @@
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
 
+## Sumativa 3 — cierre integrado en PR14
+
+- [Refuerzo de criterios de rúbrica y comparaciones pareadas](revision_equipo/REFUERZO_RUBRICA_S3.md). Evidencia adicional con modelos congelados; CI nueva por confirmar.
+
+- [Índice de entregables](S3/README_CIERRE.md) · [Matriz de criterios](S3/plan/MATRIZ_CUMPLIMIENTO.md) · [Auditoría complementaria](revision_equipo/AUDITORIA_CONTINUIDAD_S3.md).
+- El cierre integrado inicial pasó CI; dos validadores presentaron discrepancias numéricas mínimas en AUC/AP. Corrección de tolerancias aplicada en esta rama; nueva CI pendiente. Exposición y aprobación cruzada pendientes.
+
 ## Sumativa 2 — V5 (revisión 07/12/2026)
 
 - [Informe V5 PDF, siete páginas](S2/Sumativa2_Informe_V5_Plantilla_UNAB.pdf) · [Word editable](S2/Sumativa2_Informe_V5_Plantilla_UNAB.docx) · [Notebook ejecutado](S2/Sumativa2_Simulacion.ipynb).

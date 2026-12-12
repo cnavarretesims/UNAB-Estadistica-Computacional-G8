@@ -1,0 +1,37 @@
+name: Validar S3 etapas 10–12
+on:
+  push:
+    paths: ['S3/**', 'S1/**', 'S2/**', '.github/workflows/validar-etapas10-12.yml']
+  pull_request:
+    paths: ['S3/**', 'S1/**', 'S2/**', '.github/workflows/validar-etapas10-12.yml']
+permissions:
+  contents: read
+jobs:
+  modelo-bootstrap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Instalar dependencias fijadas
+        run: python -m pip install -r S3/requirements_preparacion.txt
+      - name: Verificar línea base S1/S2
+        run: python S3/src/validar_preparacion.py
+      - name: Auditoría y reejecución de modelos, bootstrap e imputaciones
+        run: python S3/src/validar_etapas10_12.py --reproduce
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-s3-etapas10-12
+          path: |
+            S3/Avance_Etapas10_12.ipynb
+            S3/resultados/etapas10_12/
+            S3/plan/AVANCE_ETAPAS10_12.md
+          if-no-files-found: error

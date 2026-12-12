@@ -1,0 +1,31 @@
+{
+  "version": "etapas10_12",
+  "base": "d3add2dbca7136de434908d726eee2d9cd5a16df",
+  "archivos": {
+    "S3/src/modelos_etapas10_12.py": "68a42c78e5c702c50856f0edbde6fd84e9ea30cab69b4363891f88e8b0ab6510",
+    "S3/src/validar_etapas10_12.py": "943f84de12f678e2fc26cf58a6ba43f70988117851bf27972ca4305d6136331c",
+    "S3/Avance_Etapas10_12.ipynb": "eef99c09e3e172bbe8d95f8f17432ce0d29488ca922537f9c04b6662743ca6b6",
+    "S3/plan/AVANCE_ETAPAS10_12.md": "bf7c30f4ef4d90d166d7c9692ae774ca08efe341db38dbc6b6f905ab333e056b",
+    ".github/workflows/validar-etapas10-12.yml": "e4af0a541a1b88fe3272e238b6c88d3583eca547ecabc4edadcb2a83660bec7d",
+    "S3/resultados/etapas10_12/bootstrap_coeficientes.csv": "e09578f6d3e1bcba80bb763d7c08d4e30f5cfcf06e6ba061e48718acd103f3eb",
+    "S3/resultados/etapas10_12/bootstrap_convergencia.csv": "6883e3774a4e6a00b33841c278c36898c207efcade328aa77458936082f73d8f",
+    "S3/resultados/etapas10_12/bootstrap_distribuciones.npz": "b2d8c7e5da0aec75016a6f579e8faf353fd8319e0b6b26dfcddb241ad145a2d3",
+    "S3/resultados/etapas10_12/bootstrap_manifest.json": "53e9f034ef5686d38156648fbc94f6ccc76ab05690b2ecf7eff5f4c81c0d905d",
+    "S3/resultados/etapas10_12/calibracion.csv": "e1cbaded3897e2e255a7af25b9fde8b6a879f4e92c894da2ee4853e1cc935061",
+    "S3/resultados/etapas10_12/coeficientes.csv": "0b50430c355f5494866da07ad33c1296a6be9361b36fc6cded2f7df5e780d657",
+    "S3/resultados/etapas10_12/contrastes_no_lineales.csv": "58bb416ea8c36c9bd0861fd2829860c1144e78044bde2d6a99035875f3da52dd",
+    "S3/resultados/etapas10_12/curvas_ROC.csv.gz": "e4787fa8404a5ac64fa2a1c79745fc6c1322e09842606496bff5fa23704fa516",
+    "S3/resultados/etapas10_12/decision_congelada.json": "f73c4469c335194a6045c46a363779831c6cab5b9b215ce44f75857969a81f56",
+    "S3/resultados/etapas10_12/desempeno.csv": "46db4081404381462100a05665d9641346de4b28f2b64cfc286d884650c88f9d",
+    "S3/resultados/etapas10_12/diagnostico_VIF.csv": "2f307184934ec899b5f7ad6c3d888a6e6f57ede4a5e3c145b835ce832ee5541a",
+    "S3/resultados/etapas10_12/diagnostico_categorias.csv": "2d5d937f0936d69fce9ed30de1089c806a3bc78ead159a094ec3e37db150bb30",
+    "S3/resultados/etapas10_12/diagnostico_linealidad.csv": "69221ca82a4f01dba8a2949be0b91e8f451ef97477495e6ca2651ff7b3d999fa",
+    "S3/resultados/etapas10_12/diagnostico_resumen.csv": "b7c9bb3b9d84371e3e3c71a3f2ca1c8d4e5360de7a5bcd73c5664b53697123dc",
+    "S3/resultados/etapas10_12/impacto_OOF.csv": "818090be20fc251d65a0e780fbdf4eb8c7f29b0fddebb5e577e2679823b2f3c7",
+    "S3/resultados/etapas10_12/impacto_coeficientes.csv": "b9b00339ccb112cb8f120250800a6bdd3c70c78ac32295786b1de9ac7b14e155",
+    "S3/resultados/etapas10_12/impacto_imputacion.csv": "c4ba9c7096acccd962268af29934d6a640d2c98e7677ce6f3c845ea734991b35",
+    "S3/resultados/etapas10_12/modelos_folds.csv": "90200e99eff0f13298388b9ef1670f55e08bc4d9fa550f10c302535e7603ef5e",
+    "S3/resultados/etapas10_12/modelos_revisados.csv": "6ae60ebb0b228235697a1dcab5cc9e3e3e194cdf405649c50acf49c7d07fb36a",
+    "S3/resultados/etapas10_12/traza_seleccion.csv": "f80a4ee3ffe01432a1183b43fc9fa613191ba44e9dfb24f55316b3aca5f426b7"
+  }
+}

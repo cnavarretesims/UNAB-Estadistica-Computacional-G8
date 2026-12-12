@@ -1,0 +1,4 @@
+# Formativa 2 — Informe 4 · Grupo 8
+Notebook [Formativa2_Modelamiento.ipynb](Formativa2_Modelamiento.ipynb) ejecutado: cuatro partes, ocho celdas de código, matrices de confusión, ROC/PR y síntesis. Referencia a rúbrica Canvas 96 pts (21/30/30/15), fecha 13/12/2026 23:59; no pondera la nota. Único archivo de entrega: notebook. Revisión personal del equipo y entrega en Canvas pendientes; trabajo asistido por IA.
+
+Se necesitan los archivos y módulos del repositorio completo para reejecutar. Desde la raíz: `python -m pip install -r S3/requirements_preparacion.txt`; abrir notebook con Python 3.13.5. Las salidas se conservan y los CSV se regeneran en `Formativa2/resultados/`. La prueba compartida con S3 no es externa ni libre de exposición anterior; S3 no utilizará métricas test F2 para selección de modelos.
