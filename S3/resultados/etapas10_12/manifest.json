@@ -3,7 +3,7 @@
   "base": "d3add2dbca7136de434908d726eee2d9cd5a16df",
   "archivos": {
     "S3/src/modelos_etapas10_12.py": "68a42c78e5c702c50856f0edbde6fd84e9ea30cab69b4363891f88e8b0ab6510",
-    "S3/src/validar_etapas10_12.py": "fb2d75e93ba32f8928b301f9010e29d4282c6e6c16d0edad18c6f182cb8f7a51",
+    "S3/src/validar_etapas10_12.py": "943f84de12f678e2fc26cf58a6ba43f70988117851bf27972ca4305d6136331c",
     "S3/Avance_Etapas10_12.ipynb": "eef99c09e3e172bbe8d95f8f17432ce0d29488ca922537f9c04b6662743ca6b6",
     "S3/plan/AVANCE_ETAPAS10_12.md": "bf7c30f4ef4d90d166d7c9692ae774ca08efe341db38dbc6b6f905ab333e056b",
     ".github/workflows/validar-etapas10-12.yml": "e4af0a541a1b88fe3272e238b6c88d3583eca547ecabc4edadcb2a83660bec7d",

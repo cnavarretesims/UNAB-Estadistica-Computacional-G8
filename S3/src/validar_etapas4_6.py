@@ -9,6 +9,20 @@ from datos_modelamiento import ROOT,DATA,MASK,load_data,load_split,sha,read_json
 from formativa_modelo import fit_logit,choose_threshold,predict_logit
 from imputacion_lineal import PREDICTORS,BOUNDS
 
+# AUC/AP son sensibles a empates numéricos; margen absoluto de una millonésima.
+# Las métricas derivadas de conteos y Brier mantienen tolerancia estricta.
+def assert_metric_vector(actual, expected):
+    actual=np.asarray(actual,float); expected=np.asarray(expected,float)
+    np.testing.assert_allclose(actual[[0,1,2,3,6]],expected[[0,1,2,3,6]],rtol=1e-9,atol=1e-10)
+    np.testing.assert_allclose(actual[4:6],expected[4:6],rtol=0,atol=1e-6)
+    print('Delta máximo AUC/AP:',float(np.max(np.abs(actual[4:6]-expected[4:6]))))
+
+def assert_tables(actual, expected, **kwargs):
+    rank=[c for c in actual.columns if c in {'ROC_AUC','PR_AUC_AP','AP','ROC_AUC_OOF','AP_OOF'}]
+    for c in rank:
+        np.testing.assert_allclose(actual[c],expected[c],rtol=0,atol=1e-6,equal_nan=True)
+    pd.testing.assert_frame_equal(actual.drop(columns=rank),expected.drop(columns=rank),**kwargs)
+
 def verify():
     df=load_data(); split,meta=load_split(df)
     tr=df.loc[split.particion=='train']; te=df.loc[split.particion=='test']; y=te.Revenue.astype(int).to_numpy()
@@ -28,7 +42,7 @@ def verify():
         tn=int(np.sum((yy==0)&(z==0)));fp=int(np.sum((yy==0)&(z==1)));fn=int(np.sum((yy==1)&(z==0)));tp=int(np.sum((yy==1)&(z==1)))
         assert (tn,fp,fn,tp)==(row.TN,row.FP,row.FN,row.TP)
         expect=[(tn+tp)/len(d),tp/max(tp+fp,1),tp/max(tp+fn,1),2*tp/max(2*tp+fp+fn,1),roc_auc_score(yy,p),average_precision_score(yy,p),np.mean((yy-p)**2)]
-        np.testing.assert_allclose(expect,row[['accuracy','precision','recall','F1','ROC_AUC','PR_AUC_AP','Brier']].to_numpy(float),rtol=1e-10,atol=1e-12)
+        assert_metric_vector(expect,row[['accuracy','precision','recall','F1','ROC_AUC','PR_AUC_AP','Brier']].to_numpy(float))
     print('Partición, separación de grupos, mediana train, invariancia al test, OR, umbral OOF y métricas F2: OK.')
     # Recalcular OLS independientemente mediante mínimos cuadrados NumPy, sin statsmodels.
     pred=pd.read_csv(s3/'imputacion_predicciones.csv');coef=pd.read_csv(s3/'imputacion_coeficientes.csv');err=pd.read_csv(s3/'imputacion_errores.csv')
@@ -62,7 +76,7 @@ def reproduce():
             print('Reejecución aislada:',path,'OK')
         for folder,pattern in [('Formativa2/resultados','f2_*.csv'),('S3/resultados','imputacion_*.csv')]:
             for path in sorted((ROOT/folder).glob(pattern)):
-                pd.testing.assert_frame_equal(pd.read_csv(path),pd.read_csv(dest/folder/path.name),check_exact=False,rtol=1e-8,atol=1e-10)
+                assert_tables(pd.read_csv(path),pd.read_csv(dest/folder/path.name),check_exact=False,rtol=1e-8,atol=1e-10)
         a=read_json(ROOT/'Formativa2/resultados/f2_umbral.json');b=read_json(dest/'Formativa2/resultados/f2_umbral.json');assert a.keys()==b.keys()
         for k in a:
             if isinstance(a[k],float):np.testing.assert_allclose(a[k],b[k],rtol=1e-8,atol=1e-10)
