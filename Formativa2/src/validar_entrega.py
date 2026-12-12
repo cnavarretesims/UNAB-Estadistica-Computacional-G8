@@ -1,7 +1,7 @@
 """Ejecutar y verificar notebook autónomo F2, sin acceso al árbol del repositorio durante ejecución."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import json, shutil, re
+
 import nbformat
 import numpy as np
 import pandas as pd
@@ -19,13 +19,13 @@ def main():
         cells=[c for c in n.cells if c.cell_type=='code']
         assert all(c.execution_count is not None and c.outputs and not any(o.output_type=='error' for o in c.outputs) for c in cells)
         assert sum('image/png' in o.get('data',{}) for c in cells for o in c.outputs)==2
-        # Extraer resultados desde el kernel vivo mediante una celda de control, sin incluirla en la entrega.
-        # Las tablas del notebook se verifican también contra la evidencia congelada en la siguiente ejecución.
+        # Las aserciones numéricas del notebook deben ejecutarse antes de publicar el artefacto.
         texts='\n'.join(o.get('text','') for c in cells for o in c.outputs if o.output_type=='stream')
         assert 'integridad verificada' in texts
         assert '0 compras detectadas de 572' in texts and '335 compras detectadas de 572' in texts
         assert '969 falsas alertas' in texts and 'VIF máximo: 1.658' in texts
-        # Control numérico del resultado HTML/texto y del reporte de clasificación.
+        assert 'Control numérico V2: partición, matrices exactas, métricas, coeficientes, OR y VIF conformes.' in texts
+        # Comprobación adicional del reporte de clasificación.
         assert 'Accuracy=0.674, precision=0.257, recall=0.586, F1=0.357' in texts
         dest=ROOT/'Formativa2/entrega_ejecutada';dest.mkdir(exist_ok=True)
         nbformat.write(n,dest/'Formativa2_Informe4_Grupo8.ipynb')
