@@ -2,6 +2,10 @@
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
 
+## Formativa 2 — entrega Canvas 13/12/2026
+
+- [Notebook autónomo de entrega (fuente)](Formativa2/Entrega_Formativa2_Grupo8.ipynb) · [Auditoría de rúbrica](revision_equipo/AUDITORIA_ENTREGA_FORMativa2.md). Descargar el artefacto ejecutado del workflow **Formativa 2 entrega Canvas** antes de subir a Canvas. El notebook histórico se conserva intacto.
+
 ## Sumativa 3 — cierre integrado en PR14
 
 - [Refuerzo de criterios de rúbrica y comparaciones pareadas](revision_equipo/REFUERZO_RUBRICA_S3.md). Evidencia adicional con modelos congelados; CI nueva por confirmar.

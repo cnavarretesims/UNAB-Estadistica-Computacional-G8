@@ -1,0 +1,29 @@
+name: Formativa 2 entrega Canvas
+on:
+  push:
+    paths: ['Formativa2/Entrega_Formativa2_Grupo8.ipynb','Formativa2/src/validar_entrega.py','.github/workflows/formativa2-entrega.yml']
+  pull_request:
+    paths: ['Formativa2/Entrega_Formativa2_Grupo8.ipynb','Formativa2/src/validar_entrega.py','.github/workflows/formativa2-entrega.yml']
+permissions:
+  contents: read
+jobs:
+  entrega:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r S3/requirements_preparacion.txt
+      - run: python -m ipykernel install --user --name python3
+      - run: python Formativa2/src/validar_entrega.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: formativa2-entrega-ejecutada
+          path: Formativa2/entrega_ejecutada/Formativa2_Informe4_Grupo8.ipynb
+          if-no-files-found: error
