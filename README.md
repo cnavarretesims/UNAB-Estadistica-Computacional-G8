@@ -10,8 +10,8 @@ La V1 fue ejecutada exitosamente en CI 49016677093; la V2 mejora redacción, int
 
 ## Sumativa 3 V2 — entrega actual
 
-- [Índice V2 y reproducción](S3/README_V2.md) · [Auditoría final](revision_equipo/AUDITORIA_FINAL_S3_V2.md) · [Defensa oral](revision_equipo/DEFENSA_S3_V2.md).
-- Los siete archivos de Cristian coinciden con el paquete original. Se añade CI específica para validar y generar la entrega ejecutada V2. Revisiones personales y merge pendientes.
+- [Índice V2 y reproducción](S3/README_V2.md) · [Auditoría final](revision_equipo/AUDITORIA_FINAL_S3_V2.md).
+- Cristian cargó siete archivos y retiró posteriormente los dos guiones de apoyo. La CI específica valida los cinco archivos restantes y genera la entrega ejecutada V2. Revisiones personales y merge pendientes.
 
 ## Sumativa 3 — cierre integrado anterior (histórico) en PR14
 

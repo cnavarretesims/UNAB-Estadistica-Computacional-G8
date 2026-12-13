@@ -18,3 +18,6 @@ Cristian realizó cuatro commits en PR14: d75123d, 1c4aafe, e55f9f6, 58ccaa1, si
 
 ## Correcciones de cierre
 El validador anterior solo verificaba V1; se añade validador independiente de V2, huellas de siete archivos, verificación de páginas/láminas/notas y concordancia estadística, ejecución de las 16 celdas y publicación de notebook ejecutado. V1 y S1/S2/F2 conservados. La nueva CI debe terminar con éxito antes de declarar cierre. El informe y PPT originales V2 no se modifican porque ya integran los intervalos y alertas; verificar visualmente la presentación y ensayar. La aprobación cruzada y Canvas son responsabilidad del equipo.
+
+## Ajuste posterior de alcance
+Cristian retiró los dos guiones V2 de apoyo en 98869c1 y c741a7e. La comprobación histórica de 600 segundos se conserva como antecedente; el control actual verifica cinco archivos y las diez láminas con notas. El paquete no incluye guiones separados ni material de preparación de defensa. No se certifica duración real ni aprobación personal.

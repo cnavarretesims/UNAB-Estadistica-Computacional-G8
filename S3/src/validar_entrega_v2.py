@@ -16,7 +16,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def norm(s):return ' '.join(s.replace('\u00a0',' ').split())
 def integrity(root):
     lines=MAN.read_text().splitlines()
-    assert len(lines)==7
+    assert len(lines)==5
     for line in lines:
         digest,rel=line.split('  ',1);p=(root/rel).resolve()
         assert p.is_relative_to(root) and sha(p)==digest,rel
@@ -31,13 +31,6 @@ def document_checks():
         assert z.testzip() is None
         t=norm(' '.join(x.text or '' for x in ET.fromstring(z.read('word/document.xml')).findall('.//w:t',ns)))
         for key in ['0,7538','71,50','10.000','0,02375','0,03371','1.122']:assert key in t,key
-    g=json.loads((S3/'presentacion/Guion_V2.json').read_text())
-    assert [x['slide'] for x in g]==list(range(1,11))
-    assert sum(x['seconds'] for x in g)==600
-    assert all(sum(x['seconds'] for x in g if x['speaker']==p)==300 for p in ['Claudio','Cristian'])
-    assert all(x['text'].strip() for x in g)
-    script=PdfReader(S3/'presentacion/Sumativa3_Guion_Grupo8_V2.pdf')
-    assert len(script.pages)==5
     ns={'a':'http://schemas.openxmlformats.org/drawingml/2006/main'}
     with zipfile.ZipFile(S3/'presentacion/Sumativa3_Presentacion_Grupo8_V2.pptx') as z:
         assert z.testzip() is None
@@ -45,10 +38,10 @@ def document_checks():
             assert len([k for k in z.namelist() if re.fullmatch(prefix+r'\d+\.xml',k)])==10
         slide_text=norm(' '.join(x.text or '' for i in range(1,11) for x in ET.fromstring(z.read(f'ppt/slides/slide{i}.xml')).findall('.//a:t',ns)))
         for key in ['0,7538','71,50','10.000','0,02375','0,03371','1.122']:assert key in slide_text,key
-        for i,item in enumerate(g,1):
+        for i in range(1,11):
             note=norm(' '.join(x.text or '' for x in ET.fromstring(z.read(f'ppt/notesSlides/notesSlide{i}.xml')).findall('.//a:t',ns)))
-            assert norm(item['text']) in note, i
-    return len(pdf.pages),len(g),sum(len(x['text'].split()) for x in g)
+            assert note.strip(), i
+    return len(pdf.pages),10
 def numeric_checks():
     d=S3/'resultados/etapas10_12'
     t=pd.read_csv(d/'desempeno.csv')
@@ -70,7 +63,7 @@ def numeric_checks():
         x=e.query("variable==@target and evaluacion=='test_ocultos'").set_index('estrategia')
         np.testing.assert_allclose(p['delta_RMSE_MAE_mediana_menos_OLS'],x.loc['mediana',['RMSE','MAE']].astype(float)-x.loc['regresion',['RMSE','MAE']].astype(float),atol=1e-10)
 def main():
-    integrity(ROOT);pages,slides,words=document_checks();numeric_checks()
+    integrity(ROOT);pages,slides=document_checks();numeric_checks()
     rel=Path('S3/Sumativa3_Modelamiento_Integrado_V2.ipynb')
     n=nbformat.read(ROOT/rel,4);nbformat.validate(n)
     code=[c for c in n.cells if c.cell_type=='code'];assert len(code)==16
@@ -89,8 +82,8 @@ def main():
         for line in MAN.read_text().splitlines():
             _,p=line.split('  ',1)
             if p!=str(rel):shutil.copy2(ROOT/p,out/Path(p).name)
-        for p in ['revision_equipo/DEFENSA_S3_V2.md','revision_equipo/AUDITORIA_FINAL_S3_V2.md','S3/README_V2.md']:
+        for p in ['revision_equipo/AUDITORIA_FINAL_S3_V2.md','S3/README_V2.md']:
             shutil.copy2(ROOT/p,out/Path(p).name)
         (out/'SHA256_ENTREGA.txt').write_text(''.join(f'{sha(p)}  {p.name}\n' for p in sorted(out.iterdir()) if p.name!='SHA256_ENTREGA.txt'))
-    print(f'V2 conforme: siete huellas, {pages} páginas, {slides} diapositivas, guion {words} palabras / 600 s, 16 celdas ejecutadas, 9 figuras, métricas y seis IC pareados.')
+    print(f'V2 conforme: cinco huellas, {pages} páginas, {slides} diapositivas, 16 celdas ejecutadas, 9 figuras, métricas y seis IC pareados.')
 if __name__=='__main__':main()
