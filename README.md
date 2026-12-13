@@ -8,7 +8,12 @@ La V1 fue ejecutada exitosamente en CI 49016677093; la V2 mejora redacción, int
 
 - [Notebook autónomo de entrega (fuente)](Formativa2/Entrega_Formativa2_Grupo8.ipynb) · [Auditoría de rúbrica](revision_equipo/AUDITORIA_ENTREGA_FORMativa2.md). Descargar el artefacto ejecutado del workflow **Formativa 2 entrega Canvas** antes de subir a Canvas. El notebook histórico se conserva intacto.
 
-## Sumativa 3 — cierre integrado en PR14
+## Sumativa 3 V2 — entrega actual
+
+- [Índice V2 y reproducción](S3/README_V2.md) · [Auditoría final](revision_equipo/AUDITORIA_FINAL_S3_V2.md) · [Defensa oral](revision_equipo/DEFENSA_S3_V2.md).
+- Los siete archivos de Cristian coinciden con el paquete original. Se añade CI específica para validar y generar la entrega ejecutada V2. Revisiones personales y merge pendientes.
+
+## Sumativa 3 — cierre integrado anterior (histórico) en PR14
 
 - [Refuerzo de criterios de rúbrica y comparaciones pareadas](revision_equipo/REFUERZO_RUBRICA_S3.md). Evidencia adicional con modelos congelados; CI nueva por confirmar.
 

@@ -1,0 +1,2 @@
+# Trazabilidad final S3 V2
+La plantilla oficial fija 105 puntos. Ver [auditoría de los seis criterios](../revision_equipo/AUDITORIA_FINAL_S3_V2.md) y [matriz histórica](plan/MATRIZ_CUMPLIMIENTO.md). Los 99 puntos de criterios técnicos/documentales se encuentran abordados; exposición de 6 puntos preparada, pendiente de realizar. No se asigna nota ni se certifican descriptores no disponibles. El nuevo control específico V2 se debe verificar en Actions.
