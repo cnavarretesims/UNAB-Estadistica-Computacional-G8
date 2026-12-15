@@ -1,0 +1,26 @@
+{
+  "version": "etapas7_9",
+  "archivos": {
+    "S3/src/modelos_etapas7_9.py": "2880c17edd1fba45b9cddb2a015896a653ea68b1eded08a8bbaaaf1c132c8fd9",
+    "S3/src/validar_etapas7_9.py": "766ed479e377c780c5cd62de4b236b48fc34fbcbd8e603d8ac61527532cac331",
+    "S3/plan/AVANCE_ETAPAS7_9.md": "b3e586abaab38c8b1d208149573ae99f1bb458ba26fd8bc06c41891dd0bbff3d",
+    ".github/workflows/validar-etapas7-9.yml": "c7f42c81ac4f54cba5d822b4d26fce741d33f00cd265c7239d99b761171d0205",
+    "S3/Avance_Etapas7_9.ipynb": "7b54c75a90880b3a8d61c5cdbdedd7ce045a49acf209cd62054afdc93868485c",
+    "S3/resultados/etapas7_9/comparacion_cobertura.csv": "90ef89d3b85e5b0ffa3c8f24c9564d2c81a58635be972629aceb97cb3964126b",
+    "S3/resultados/etapas7_9/comparacion_correlaciones.csv": "58d92a9c156522f61eef2cd1240cd6c0f974097e16b07fbccdda65ad45fe2a9e",
+    "S3/resultados/etapas7_9/comparacion_distribuciones.csv": "fbb98b9b13bfd2120f227b5e0a0993ef515221391fdbeb08bca6a665eca9b968",
+    "S3/resultados/etapas7_9/comparacion_imputacion_OOF.csv": "a6d6026675e20f1c91bf9d7069ee8f1f035e788f960c5ab4baaeb5533b834067",
+    "S3/resultados/etapas7_9/diagnostico_VIF.csv": "230f2407b928336ef136ddd9691aefe4392a38ea92795540e5c2bfcbe9758655",
+    "S3/resultados/etapas7_9/diagnostico_categorias.csv": "effcee58864e9a7ded9af5f7cd0abaf2d83b701062d5dee2dc1a3cd009123b07",
+    "S3/resultados/etapas7_9/diagnostico_influyentes.csv": "84ebda9a8d714e09d780e10775bf8065ec7ca504d80221539e9c66fee0178736",
+    "S3/resultados/etapas7_9/diagnostico_logit.csv": "2e6f1c00edcc6069716959a210a9eb9ce1c2fb8b5a882d9f286aff0a98bdacb0",
+    "S3/resultados/etapas7_9/diagnostico_residuos.csv": "d5f91fd2fa64e091e321329836001582db811043d98bf14ec7c33129c4656a3b",
+    "S3/resultados/etapas7_9/diagnostico_sensibilidad.csv": "35d05e1a7247f77d1f52f84154b523b81c049b568231d1482eaa57b8b5fd88b8",
+    "S3/resultados/etapas7_9/modelos_OOF.csv": "f69484b62636d03d79624fce92ac378b6414f2ad98a8aacc3832573293bfc0eb",
+    "S3/resultados/etapas7_9/modelos_coeficientes.csv": "6c9e908c65a81b3cf2e58495dd17f0b5d12a33843e9b27b64c5eb51f6c8fdb69",
+    "S3/resultados/etapas7_9/modelos_folds.csv": "eb66019eb29b25207caced3294727d192c05ac4e3f6cfe9977e7c9bfe175ef81",
+    "S3/resultados/etapas7_9/modelos_resumen.csv": "3cacb3d251109c68da6e8a67526af3cc3368edfc54e85b751d1e1f3e675661ba",
+    "S3/resultados/etapas7_9/modelos_seleccion_traza.csv": "d4570ec6b10065266a21a0733f1fb7d7d60ec1dec071c188c274056f36c53be3",
+    "S3/resultados/etapas7_9/decisiones.json": "9d8e7ba7e01d060db0fb5e377a16ff8c23df8a161439b87d3bf64720f786a14c"
+  }
+}

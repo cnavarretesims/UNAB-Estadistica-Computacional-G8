@@ -1,0 +1,33 @@
+name: Validar avance S3 etapas 7–9
+on:
+  push:
+    paths: ['S3/**', 'S1/**', 'S2/**', '.github/workflows/validar-etapas7-9.yml']
+  pull_request:
+    paths: ['S3/**', 'S1/**', 'S2/**', '.github/workflows/validar-etapas7-9.yml']
+permissions:
+  contents: read
+jobs:
+  modelos-internos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: module://matplotlib_inline.backend_inline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Instalar dependencias fijadas
+        run: python -m pip install -r S3/requirements_preparacion.txt
+      - name: Recalcular y auditar resultados de entrenamiento
+        run: python S3/src/validar_etapas7_9.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-s3-etapas7-9
+          path: |
+            S3/Avance_Etapas7_9.ipynb
+            S3/resultados/etapas7_9/
+            S3/plan/AVANCE_ETAPAS7_9.md
+          if-no-files-found: error

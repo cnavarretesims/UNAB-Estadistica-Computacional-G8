@@ -1,0 +1,8 @@
+variable,predictor,rho_S1_reconstruida,rho_train
+ProductRelated_Duration,ProductRelated,0.8816305307560028,0.8797452753488089
+ProductRelated_Duration,ExitRates,-0.4763722826352114,-0.4808108457110005
+ProductRelated_Duration,Administrative_Duration,0.41357439422328274,0.415953894348258
+ProductRelated_Duration,Informational_Duration,0.3680051927041757,0.3776452793963017
+BounceRates,ExitRates,0.6029212814781917,0.5979557293146124
+BounceRates,Administrative_Duration,-0.16354641833145772,-0.16084896967761858
+BounceRates,SpecialDay,0.13783795059483206,0.12941725186044867

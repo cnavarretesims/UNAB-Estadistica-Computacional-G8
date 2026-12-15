@@ -1,0 +1,43 @@
+{
+  "semilla": 42,
+  "metodo": "StratifiedGroupKFold 10; tres folds de prueba elegidos por tamaño y prevalencia; CV train 5 folds agrupados",
+  "folds_test": [
+    0,
+    1,
+    4
+  ],
+  "columnas_firma": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ExitRates",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "n_grupos": 12157,
+  "dataset_sha256": "d659ca18510cad69b282eac9ad819c9cecd8232ca4580651bc5a418a3194eb49",
+  "resumen": {
+    "train": {
+      "n": 8631,
+      "compras": 1336,
+      "grupos": 8514,
+      "completos": 6705
+    },
+    "test": {
+      "n": 3699,
+      "compras": 572,
+      "grupos": 3643,
+      "completos": 2838
+    }
+  },
+  "advertencia": "La exploración S1/S2 utilizó toda la base; F2 usa test compartido. No es prueba externa independiente. No ajustar ni elegir modelos por métricas test.",
+  "particion_sha256": "ed13576b91b694119f9634d6f9b9676e4e7babecd6b30da2cdf24cba04cd83de"
+}

@@ -1,0 +1,243 @@
+{
+  "modelo_final": "BIC",
+  "representante_IC": "BIC",
+  "candidatos": [
+    "S1_S2",
+    "stepwise",
+    "BIC"
+  ],
+  "especificacion": [
+    "ProductRelated_Duration",
+    "VisitorType",
+    "ExitRates",
+    "SpecialDay",
+    "Month"
+  ],
+  "umbral_F1_OOF": 0.17401458992442176,
+  "test_usado_para_seleccion": false,
+  "criterio": "Sin separación al retirar 10 influyentes; VIF <10; AP OOF a <=0.005 de la máxima y menor k. BIC si AP a <=0.005 de AIC. Curvatura residual se reporta; criterio exploratorio.",
+  "preprocesamiento": {
+    "winsor": {
+      "ProductRelated_Duration": [
+        0.0,
+        9040.758759700024
+      ],
+      "ProductRelated": [
+        1.0,
+        230.0
+      ],
+      "Administrative": [
+        0.0,
+        14.0
+      ],
+      "Administrative_Duration": [
+        0.0,
+        864.5958332900082
+      ],
+      "Informational": [
+        0.0,
+        6.0
+      ],
+      "Informational_Duration": [
+        0.0,
+        688.6833333100028
+      ]
+    },
+    "media_transformada": {
+      "ProductRelated_Duration": 6.020502684461897,
+      "BounceRates": 0.022130363531548996,
+      "ProductRelated": 2.8843886317887457,
+      "ExitRates": 0.042881118766423365,
+      "Administrative": 0.7907695725285223,
+      "Administrative_Duration": 2.2983737138642386,
+      "Informational": 0.23518682780254,
+      "Informational_Duration": 0.8417312410094605,
+      "SpecialDay": 0.059367396593673974
+    },
+    "escala": {
+      "ProductRelated_Duration": 1.9545297812713518,
+      "BounceRates": 0.047334708807435615,
+      "ProductRelated": 1.11528286942519,
+      "ExitRates": 0.04810118855032848,
+      "Administrative": 0.8580918925606439,
+      "Administrative_Duration": 2.3583296628848185,
+      "Informational": 0.48922455229109824,
+      "Informational_Duration": 1.808068817572164,
+      "SpecialDay": 0.19562476109611096
+    },
+    "categorias": {
+      "VisitorType": {
+        "reference": "Returning_Visitor",
+        "levels": [
+          "New_Visitor",
+          "Other",
+          "Returning_Visitor"
+        ]
+      },
+      "Month": {
+        "reference": "Q4",
+        "levels": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ]
+      },
+      "Weekend": {
+        "reference": "False",
+        "levels": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    "basis": {
+      "ProductRelated_Duration": [
+        {
+          "termino": "ProductRelated_Duration_tramo1",
+          "nudo": -0.5550339723623613,
+          "beta": [
+            0.7547560471460377,
+            0.5010008916445325
+          ],
+          "sd": 0.3150516696105301
+        },
+        {
+          "termino": "ProductRelated_Duration_tramo2",
+          "nudo": 0.19393194441283707,
+          "beta": [
+            0.2553402433132436,
+            0.24079761903132213,
+            0.21952181401214846
+          ],
+          "sd": 0.14109227174134523
+        },
+        {
+          "termino": "ProductRelated_Duration_tramo3",
+          "nudo": 0.7474091081377916,
+          "beta": [
+            0.0626747748030745,
+            0.07769874058103987,
+            0.0833325728521532,
+            0.08886183447777257
+          ],
+          "sd": 0.07777581907847023
+        }
+      ],
+      "BounceRates": [
+        {
+          "termino": "BounceRates_tramo1",
+          "nudo": -0.355474295681509,
+          "beta": [
+            0.4100606292800501,
+            0.9747210687760522
+          ],
+          "sd": 0.04749947951944617
+        },
+        {
+          "termino": "BounceRates_tramo2",
+          "nudo": -0.14251167275564466,
+          "beta": [
+            0.3343532500516867,
+            0.9155607678427041,
+            0.10301754217250342
+          ],
+          "sd": 0.050534932183110386
+        },
+        {
+          "termino": "BounceRates_tramo3",
+          "nudo": 0.5887780271730135,
+          "beta": [
+            0.2095908678676562,
+            0.7021820479320616,
+            0.13283544846325052,
+            0.10683874769671452
+          ],
+          "sd": 0.11283534697094108
+        }
+      ],
+      "ExitRates": [
+        {
+          "termino": "ExitRates_tramo1",
+          "nudo": -0.6316084837412171,
+          "beta": [
+            0.6540714935729538,
+            0.9823774085799578
+          ],
+          "sd": 0.05118223618499533
+        },
+        {
+          "termino": "ExitRates_tramo2",
+          "nudo": -0.3620475770198913,
+          "beta": [
+            0.48134911520138,
+            0.9186595900090648,
+            0.10504841332319566
+          ],
+          "sd": 0.07914094203317246
+        },
+        {
+          "termino": "ExitRates_tramo3",
+          "nudo": 0.3539468970868159,
+          "beta": [
+            0.25811079868628223,
+            0.6800735911448481,
+            0.120876188398205,
+            0.14943716007902375
+          ],
+          "sd": 0.15050675513063363
+        }
+      ]
+    },
+    "groups": {
+      "ProductRelated_Duration": [
+        "ProductRelated_Duration",
+        "ProductRelated_Duration_tramo1",
+        "ProductRelated_Duration_tramo2",
+        "ProductRelated_Duration_tramo3"
+      ],
+      "BounceRates": [
+        "BounceRates",
+        "BounceRates_tramo1",
+        "BounceRates_tramo2",
+        "BounceRates_tramo3"
+      ],
+      "ProductRelated": [
+        "ProductRelated"
+      ],
+      "ExitRates": [
+        "ExitRates",
+        "ExitRates_tramo1",
+        "ExitRates_tramo2",
+        "ExitRates_tramo3"
+      ],
+      "Administrative": [
+        "Administrative"
+      ],
+      "Administrative_Duration": [
+        "Administrative_Duration"
+      ],
+      "Informational": [
+        "Informational"
+      ],
+      "Informational_Duration": [
+        "Informational_Duration"
+      ],
+      "SpecialDay": [
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "VisitorType_New_Visitor",
+        "VisitorType_Other"
+      ],
+      "Month": [
+        "Month_Q1",
+        "Month_Q2",
+        "Month_Q3"
+      ],
+      "Weekend": [
+        "Weekend_True"
+      ]
+    }
+  }
+}

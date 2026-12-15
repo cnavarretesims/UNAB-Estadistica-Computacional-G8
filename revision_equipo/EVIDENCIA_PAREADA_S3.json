@@ -1,0 +1,65 @@
+{
+  "semilla": 20261212,
+  "B": 2000,
+  "alcance": "Comparación retrospectiva condicional a ajustes congelados; test ya explorado, no confirmación externa ni selección.",
+  "imputacion": {
+    "ProductRelated_Duration": {
+      "n": 456,
+      "delta_RMSE_MAE_mediana_menos_OLS": [
+        822.8263506745345,
+        469.66210208710555
+      ],
+      "B_validas": 2000,
+      "fallos": 0,
+      "IC95": [
+        [
+          627.8761380192622,
+          1016.0343599390908
+        ],
+        [
+          380.8543255405872,
+          569.111165282122
+        ]
+      ]
+    },
+    "BounceRates": {
+      "n": 455,
+      "delta_RMSE_MAE_mediana_menos_OLS": [
+        0.03991591409626309,
+        0.015098532591036828
+      ],
+      "B_validas": 2000,
+      "fallos": 0,
+      "IC95": [
+        [
+          0.03170789730298857,
+          0.047808700528149776
+        ],
+        [
+          0.01068853940285893,
+          0.01969980297834065
+        ]
+      ]
+    }
+  },
+  "clasificacion": {
+    "comparacion": "BIC menos S1/S2; mismo test y mismas sesiones",
+    "n": 3699,
+    "delta_AUC_AP": [
+      0.023749835070589698,
+      0.03371480938350041
+    ],
+    "B_validas": 2000,
+    "fallos": 0,
+    "IC95": [
+      [
+        0.012234692867759512,
+        0.03510529901353805
+      ],
+      [
+        0.013959867258920669,
+        0.05381211567732961
+      ]
+    ]
+  }
+}

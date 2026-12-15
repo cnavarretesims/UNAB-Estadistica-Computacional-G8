@@ -1,0 +1,27 @@
+name: Evidencia pareada S3
+on:
+  push:
+    paths: ['S3/src/evidencia_pareada_s3.py', '.github/workflows/evidencia-pareada-s3.yml']
+  pull_request:
+    paths: ['S3/src/evidencia_pareada_s3.py', '.github/workflows/evidencia-pareada-s3.yml']
+permissions:
+  contents: read
+jobs:
+  evidencia:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r S3/requirements_preparacion.txt
+      - run: python S3/src/evidencia_pareada_s3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-pareada-s3
+          path: revision_equipo/EVIDENCIA_PAREADA_S3.json
+          if-no-files-found: error

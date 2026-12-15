@@ -1,0 +1,9 @@
+{
+  "B_validas": 10000,
+  "intentos": 10000,
+  "fallos": {},
+  "n_grupos_train": 8514,
+  "seed": 20261211,
+  "metodo": "Bootstrap de grupos train; reestimar OLS ponderada y Logit, mantener especificación, escala, nudos, recortes y categorías fijos. IC percentil condicional; no incluye incertidumbre de selección.",
+  "criterios": "Discrepancia exclusión cero, razón de anchos >1.5 o cambios signo >10%; exploratorios."
+}

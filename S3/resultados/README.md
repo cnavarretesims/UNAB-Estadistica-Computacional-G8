@@ -1,0 +1,2 @@
+# Resultados de avance S3
+`particion_70_30.csv` y manifiesto fijan IDs y folds (row_id base cero). `imputacion_*.csv`: asociaciones, coeficientes, VIF, diagnósticos, CV y errores frente a mediana, predicciones de 2.960 celdas faltantes. Valores originales MCAR no se publican de nuevo. El dataset imputado se reconstruye en memoria desde la base congelada. Manifiesto de integridad de etapas 4–6; comparación integral pendiente.

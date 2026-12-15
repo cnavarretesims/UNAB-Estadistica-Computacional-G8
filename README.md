@@ -2,6 +2,24 @@
 
 **Inteligencia comercial predictiva: conversión en comercio electrónico.** Docente: Jean Paul Maidana Gonzalez. Integrantes: Claudio Navarrete Sims y Cristian Pérez Cortés.
 
+## Formativa 2 — entrega Canvas 13/12/2026 (V2, revisión académica)
+
+La V1 fue ejecutada exitosamente en CI 49016677093; la V2 mejora redacción, interpretación y controles numéricos sin modificar el modelo. Descargar el artefacto de la nueva ejecución exitosa, no el anterior.
+
+- [Notebook autónomo de entrega (fuente)](Formativa2/Entrega_Formativa2_Grupo8.ipynb) · [Auditoría de rúbrica](revision_equipo/AUDITORIA_ENTREGA_FORMativa2.md). Descargar el artefacto ejecutado del workflow **Formativa 2 entrega Canvas** antes de subir a Canvas. El notebook histórico se conserva intacto.
+
+## Sumativa 3 V2 — entrega actual
+
+- [Índice V2 y reproducción](S3/README_V2.md) · [Auditoría final](revision_equipo/AUDITORIA_FINAL_S3_V2.md).
+- Cristian cargó siete archivos y retiró posteriormente los dos guiones de apoyo. La CI específica valida los cinco archivos restantes y genera la entrega ejecutada V2. Revisiones personales y merge pendientes.
+
+## Sumativa 3 — cierre integrado anterior (histórico) en PR14
+
+- [Refuerzo de criterios de rúbrica y comparaciones pareadas](revision_equipo/REFUERZO_RUBRICA_S3.md). Evidencia adicional con modelos congelados; CI nueva por confirmar.
+
+- [Índice de entregables](S3/README_CIERRE.md) · [Matriz de criterios](S3/plan/MATRIZ_CUMPLIMIENTO.md) · [Auditoría complementaria](revision_equipo/AUDITORIA_CONTINUIDAD_S3.md).
+- El cierre integrado inicial pasó CI; dos validadores presentaron discrepancias numéricas mínimas en AUC/AP. Corrección de tolerancias aplicada en esta rama; nueva CI pendiente. Exposición y aprobación cruzada pendientes.
+
 ## Sumativa 2 — V5 (revisión 07/12/2026)
 
 - [Informe V5 PDF, siete páginas](S2/Sumativa2_Informe_V5_Plantilla_UNAB.pdf) · [Word editable](S2/Sumativa2_Informe_V5_Plantilla_UNAB.docx) · [Notebook ejecutado](S2/Sumativa2_Simulacion.ipynb).

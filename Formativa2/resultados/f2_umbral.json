@@ -1,0 +1,14 @@
+{
+  "umbral_fijo": 0.5,
+  "umbral_F1_OOF_train": 0.18313254696090828,
+  "F1_OOF_train": 0.36342592592592593,
+  "semilla": 42,
+  "predictoras_originales": [
+    "ProductRelated_Duration",
+    "BounceRates",
+    "VisitorType"
+  ],
+  "baseline_accuracy_test": 0.8453636117869694,
+  "n_train": 8631,
+  "n_test": 3699
+}

@@ -1,0 +1,24 @@
+metodo,paso,accion,variables,n,k,logLik,AIC,BIC,p_LR
+S1_S2,0,fijo_S1_S2,ProductRelated_Duration;BounceRates;VisitorType,8631,5,-3358.598399662004,6727.196799324008,6762.512377585106,
+stepwise,0,inicio,,8631,1,-3719.3577185543354,7440.715437108671,7447.77855276089,
+stepwise,1,agregar ExitRates,ExitRates,8631,2,-3388.4528507611453,6780.905701522291,6795.03193282673,6.036171997017823e-146
+stepwise,2,agregar Month,ExitRates;Month,8631,11,-3291.764973270436,6605.529946540872,6683.224218715288,8.090727076274033e-37
+stepwise,3,agregar ProductRelated_Duration,ProductRelated_Duration;ExitRates;Month,8631,12,-3262.218265393327,6548.436530786654,6633.1939186132895,1.5036152699803984e-14
+stepwise,4,agregar VisitorType,ProductRelated_Duration;VisitorType;ExitRates;Month,8631,14,-3246.1315239732758,6520.2630479465515,6619.146667077627,1.031850952655139e-07
+stepwise,5,agregar Administrative_Duration,ProductRelated_Duration;VisitorType;ExitRates;Administrative_Duration;Month,8631,15,-3240.948653299306,6511.897306598612,6617.844041381907,0.0012837533751769538
+stepwise,6,agregar SpecialDay,ProductRelated_Duration;VisitorType;ExitRates;Administrative_Duration;SpecialDay;Month,8631,16,-3237.340533011984,6506.681066023968,6619.690916459483,0.007224686339119827
+stepwise,7,agregar ProductRelated,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;SpecialDay;Month,8631,17,-3234.9138748381256,6503.827749676251,6623.900715763985,0.02759303147148049
+stepwise,8,agregar Informational,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8631,18,-3232.436975043542,6500.873950087084,6628.010031827038,0.026033392899972096
+AIC,0,inicio,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative;Administrative_Duration;Informational;Informational_Duration;SpecialDay;Month;Weekend,8631,22,-3231.6360527040365,6507.272105408073,6662.6606497569055,
+AIC,1,retirar Informational_Duration,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative;Administrative_Duration;Informational;SpecialDay;Month;Weekend,8631,21,-3231.640324949564,6505.280649899128,6653.606078595741,
+AIC,2,retirar Administrative,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month;Weekend,8631,20,-3231.675909216905,6503.35181843381,6644.6141314782035,
+AIC,3,retirar Weekend,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8631,19,-3231.7867665734625,6501.573533146925,6635.772730539098,
+AIC,4,retirar BounceRates,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8631,18,-3232.436975043542,6500.873950087084,6628.010031827038,
+BIC,0,inicio,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative;Administrative_Duration;Informational;Informational_Duration;SpecialDay;Month;Weekend,8631,22,-3231.6360527040365,6507.272105408073,6662.6606497569055,
+BIC,1,retirar Informational_Duration,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative;Administrative_Duration;Informational;SpecialDay;Month;Weekend,8631,21,-3231.640324949564,6505.280649899128,6653.606078595741,
+BIC,2,retirar Administrative,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month;Weekend,8631,20,-3231.675909216905,6503.35181843381,6644.6141314782035,
+BIC,3,retirar Weekend,ProductRelated_Duration;BounceRates;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8631,19,-3231.7867665734625,6501.573533146925,6635.772730539098,
+BIC,4,retirar BounceRates,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;Informational;SpecialDay;Month,8631,18,-3232.436975043542,6500.873950087084,6628.010031827038,
+BIC,5,retirar Informational,ProductRelated_Duration;VisitorType;ProductRelated;ExitRates;Administrative_Duration;SpecialDay;Month,8631,17,-3234.9138748381256,6503.827749676251,6623.900715763985,
+BIC,6,retirar ProductRelated,ProductRelated_Duration;VisitorType;ExitRates;Administrative_Duration;SpecialDay;Month,8631,16,-3237.340533011984,6506.681066023968,6619.690916459483,
+BIC,7,retirar SpecialDay,ProductRelated_Duration;VisitorType;ExitRates;Administrative_Duration;Month,8631,15,-3240.948653299306,6511.897306598612,6617.844041381907,
